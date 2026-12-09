@@ -1,4 +1,4 @@
-const CACHE_NAME = 'y4n-ci-blog-muveycfs';
+const CACHE_NAME = 'y4n-ci-blog-mxg7ozvd';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
