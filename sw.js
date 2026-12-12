@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'y4n-ci-blog-';
-const CACHE_NAME = CACHE_PREFIX + 'mxk4v6p6';
+const CACHE_NAME = CACHE_PREFIX + 'mxk510wb';
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
