@@ -2,1993 +2,1993 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://xleave.github.io/about/</loc>
-    <lastmod>2026-12-12T19:17:30.252Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.002Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/categories/</loc>
-    <lastmod>2026-12-12T19:17:30.312Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.068Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/categories/工具/</loc>
-    <lastmod>2026-12-12T19:17:30.307Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.061Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/categories/工程实践/</loc>
-    <lastmod>2026-12-12T19:17:30.309Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/categories/技术/</loc>
-    <lastmod>2026-12-12T19:17:30.307Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.060Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/categories/文学/</loc>
-    <lastmod>2026-12-12T19:17:30.310Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.065Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/colophon/</loc>
-    <lastmod>2026-12-12T19:17:30.314Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.071Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/equipment/</loc>
-    <lastmod>2026-12-12T19:17:30.316Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.076Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/field-guide/</loc>
-    <lastmod>2026-12-12T19:17:30.331Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.092Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/</loc>
-    <lastmod>2026-12-12T19:17:30.343Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.110Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/action-chunk-timing/</loc>
-    <lastmod>2026-12-12T19:17:37.640Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.317Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/action-expiry/</loc>
-    <lastmod>2026-12-12T19:17:37.708Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.402Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/bezier-spline-canvas/</loc>
-    <lastmod>2026-12-12T19:17:37.775Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.485Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/big-o-complexity-sandbox/</loc>
-    <lastmod>2026-12-12T19:17:37.841Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.570Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/binary-struct-decoder/</loc>
-    <lastmod>2026-12-12T19:17:37.906Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.653Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/bode-plot-canvas/</loc>
-    <lastmod>2026-12-12T19:17:37.972Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.736Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/canvas-compare-slider/</loc>
-    <lastmod>2026-12-12T19:17:38.040Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.819Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/challenges/</loc>
-    <lastmod>2026-12-12T19:17:30.402Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.190Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/checksum-calculator/</loc>
-    <lastmod>2026-12-12T19:17:38.107Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.901Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/code-scrollytelling/</loc>
-    <lastmod>2026-12-12T19:17:38.172Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.983Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/config-code-exporter/</loc>
-    <lastmod>2026-12-12T19:17:38.237Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.066Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/convolution-inspector/</loc>
-    <lastmod>2026-12-12T19:17:38.303Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.151Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/decision-tree-navigator/</loc>
-    <lastmod>2026-12-12T19:17:38.369Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.238Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/double-pendulum-canvas/</loc>
-    <lastmod>2026-12-12T19:17:38.435Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.322Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/ekf-estimator-canvas/</loc>
-    <lastmod>2026-12-12T19:17:38.520Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.405Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/feedback-freeze/</loc>
-    <lastmod>2026-12-12T19:17:38.608Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.487Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/fft-butterfly-chart/</loc>
-    <lastmod>2026-12-12T19:17:38.687Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.570Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/fft-visualizer-canvas/</loc>
-    <lastmod>2026-12-12T19:17:38.752Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.652Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/gimbal-lock-visualizer/</loc>
-    <lastmod>2026-12-12T19:17:38.823Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.734Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/grip-weighing/</loc>
-    <lastmod>2026-12-12T19:17:38.891Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.818Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/hungarian-matcher-visualizer/</loc>
-    <lastmod>2026-12-12T19:17:38.958Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.903Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/icp-alignment-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.024Z</lastmod>
+    <lastmod>2026-12-12T19:19:40.987Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/impedance-control-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.090Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.070Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/</loc>
-    <lastmod>2026-12-12T19:17:30.640Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.471Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/jacobian-singularity-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.163Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.153Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/kalman-filter-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.229Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.235Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/kinematic-tree-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.295Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.318Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/logic-circuit-simulator/</loc>
-    <lastmod>2026-12-12T19:17:39.359Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.399Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/markov-chain-visualizer/</loc>
-    <lastmod>2026-12-12T19:17:39.426Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.484Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/matrix-transform-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.493Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.568Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/memory-layout-inspector/</loc>
-    <lastmod>2026-12-12T19:17:39.558Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.658Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/motion-planner-compare-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.624Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.756Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/neural-net-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.689Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.845Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/nyquist-plot-canvas/</loc>
-    <lastmod>2026-12-12T19:17:39.754Z</lastmod>
+    <lastmod>2026-12-12T19:19:41.938Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/pathfinding-visualizer/</loc>
-    <lastmod>2026-12-12T19:17:39.820Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.027Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/petri-net-simulator/</loc>
-    <lastmod>2026-12-12T19:17:39.885Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.112Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/pid-anti-windup-visualizer/</loc>
-    <lastmod>2026-12-12T19:17:39.951Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.195Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/protocol-frame-parser/</loc>
-    <lastmod>2026-12-12T19:17:40.017Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.278Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/quaternion-slerp-canvas/</loc>
-    <lastmod>2026-12-12T19:17:40.083Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.361Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/radar-chart/</loc>
-    <lastmod>2026-12-12T19:17:40.153Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.442Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/rim-contact/</loc>
-    <lastmod>2026-12-12T19:17:40.222Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.523Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/ring-buffer-inspector/</loc>
-    <lastmod>2026-12-12T19:17:40.289Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.606Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/robot-arm-ik/</loc>
-    <lastmod>2026-12-12T19:17:40.354Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.685Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/rotations3-d/</loc>
-    <lastmod>2026-12-12T19:17:40.419Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.765Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/rsvp-speed-reader/</loc>
-    <lastmod>2026-12-12T19:17:40.485Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.848Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/rtos-scheduler-simulator/</loc>
-    <lastmod>2026-12-12T19:17:40.551Z</lastmod>
+    <lastmod>2026-12-12T19:19:42.930Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/sensor-drift-canvas/</loc>
-    <lastmod>2026-12-12T19:17:40.617Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.013Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/sensor-sync/</loc>
-    <lastmod>2026-12-12T19:17:40.681Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.094Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/serial-waveform-generator/</loc>
-    <lastmod>2026-12-12T19:17:40.748Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.189Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/sliding-window-ba-canvas/</loc>
-    <lastmod>2026-12-12T19:17:40.813Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.272Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/tactile-grip/</loc>
-    <lastmod>2026-12-12T19:17:40.882Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.358Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/taxel-density/</loc>
-    <lastmod>2026-12-12T19:17:40.949Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.444Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/time-complexity-canvas/</loc>
-    <lastmod>2026-12-12T19:17:41.015Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.526Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/lab/web-serial-console/</loc>
-    <lastmod>2026-12-12T19:17:41.082Z</lastmod>
+    <lastmod>2026-12-12T19:19:43.610Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/map/</loc>
-    <lastmod>2026-12-12T19:17:30.660Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.503Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/papers/</loc>
-    <lastmod>2026-12-12T19:17:30.685Z</lastmod>
+    <lastmod>2026-12-12T19:19:29.534Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/actionchunking机制解析为什么vla模型输出动作序列而非单步指令/</loc>
-    <lastmod>2026-12-12T19:17:32.773Z</lastmod>
+    <lastmod>2026-12-12T19:19:32.793Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/contact-wam-rim-recovery/</loc>
-    <lastmod>2026-12-12T19:17:33.981Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.779Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/droid双机docker部署中的环境兼容性与容器化工程问题/</loc>
-    <lastmod>2026-12-12T19:17:32.874Z</lastmod>
+    <lastmod>2026-12-12T19:19:32.989Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/franka-action-trace/</loc>
-    <lastmod>2026-12-12T19:17:34.055Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.870Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/frankaemika控制架构解析从fci到polymetis的软件栈/</loc>
-    <lastmod>2026-12-12T19:17:32.953Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.128Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/github-actions自动化部署静态博客的配置记录/</loc>
-    <lastmod>2026-12-12T19:17:33.037Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.267Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/grip-force-and-weight/</loc>
-    <lastmod>2026-12-12T19:17:34.129Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.961Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/</loc>
-    <lastmod>2026-12-12T19:17:31.086Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.105Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/interactive-robotics-and-tools-demo/</loc>
-    <lastmod>2026-12-12T19:17:34.202Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.053Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/languageconditionedpolicy语言指令如何驱动机器人行为/</loc>
-    <lastmod>2026-12-12T19:17:33.117Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.412Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/markdown语法简述/</loc>
-    <lastmod>2026-12-12T19:17:33.188Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.538Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/pacer-replay/</loc>
-    <lastmod>2026-12-12T19:17:34.276Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.151Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/rosetta-touch-unit-transfer/</loc>
-    <lastmod>2026-12-12T19:17:34.350Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.249Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/rrt_rrt_prm采样式运动规划算法的原理与对比/</loc>
-    <lastmod>2026-12-12T19:17:33.273Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.678Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/rt2c-feedback-age/</loc>
-    <lastmod>2026-12-12T19:17:34.424Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.343Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/rua-runtime-decisions/</loc>
-    <lastmod>2026-12-12T19:17:34.498Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.433Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/sac算法详解最大熵强化学习框架/</loc>
-    <lastmod>2026-12-12T19:17:33.354Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.822Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/simtorealgap的来源分类与缓解策略总览/</loc>
-    <lastmod>2026-12-12T19:17:33.433Z</lastmod>
+    <lastmod>2026-12-12T19:19:33.958Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/tacinf-grip-force/</loc>
-    <lastmod>2026-12-12T19:17:34.577Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.527Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/tacmi-contact-retrieval/</loc>
-    <lastmod>2026-12-12T19:17:34.650Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.620Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/tactile-encoder-checks/</loc>
-    <lastmod>2026-12-12T19:17:34.723Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.713Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/tactile-sorting-controls/</loc>
-    <lastmod>2026-12-12T19:17:34.793Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.802Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/teacherstudent蒸馏框架在sim2real策略迁移中的应用/</loc>
-    <lastmod>2026-12-12T19:17:33.512Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.095Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/ticktac-pressure-history/</loc>
-    <lastmod>2026-12-12T19:17:34.867Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.894Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/vla推理延迟与机械臂控制频率的矛盾异步推理架构设计/</loc>
-    <lastmod>2026-12-12T19:17:33.593Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.238Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/vla模型中的flowmatching与diffusionpolicy对比/</loc>
-    <lastmod>2026-12-12T19:17:33.669Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.372Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/vla模型架构演进从rt2到π0的设计范式变迁/</loc>
-    <lastmod>2026-12-12T19:17:33.746Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.481Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/vla系统安全从约束学习到运行时屏蔽的分层防护体系/</loc>
-    <lastmod>2026-12-12T19:17:33.826Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.581Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/vlm到vla的知识继承冻结微调与表示保留的实证研究/</loc>
-    <lastmod>2026-12-12T19:17:33.904Z</lastmod>
+    <lastmod>2026-12-12T19:19:34.683Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/从仿真到真机isaacgym_mujoco_sapien仿真器的选型对比/</loc>
-    <lastmod>2026-12-12T19:17:34.945Z</lastmod>
+    <lastmod>2026-12-12T19:19:35.992Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/使用astro构建个人静态博客的实践/</loc>
-    <lastmod>2026-12-12T19:17:35.022Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.087Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/具身智能中的观测空间设计rgb深度点云与触觉的工程权衡/</loc>
-    <lastmod>2026-12-12T19:17:35.102Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.189Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/前端全局快捷键命令行与模态窗口背景滚动锁定的交互设计方案/</loc>
-    <lastmod>2026-12-12T19:17:35.178Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.286Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/动作表示的结构之争从token化到行为抽象与运动模式解耦/</loc>
-    <lastmod>2026-12-12T19:17:35.256Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.383Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/博客配色系统的设计思路/</loc>
-    <lastmod>2026-12-12T19:17:35.330Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.477Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/在astro中基于svg绘制物理足迹地图的坐标转换与对齐实践/</loc>
-    <lastmod>2026-12-12T19:17:35.408Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.576Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/域随机化domainrandomization的原理参数设计与局限性/</loc>
-    <lastmod>2026-12-12T19:17:35.489Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.678Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/基于pi05_vla机器人策略的franka实时控制中rt内核的必要性解析/</loc>
-    <lastmod>2026-12-12T19:17:35.567Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.778Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/多任务强化学习中的参数共享与任务干扰问题/</loc>
-    <lastmod>2026-12-12T19:17:35.645Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.876Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/多模态tokenization策略视觉语言与动作如何统一编码/</loc>
-    <lastmod>2026-12-12T19:17:35.725Z</lastmod>
+    <lastmod>2026-12-12T19:19:36.972Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/失败不是终点vla后训练在线适应与运行时智能的新范式/</loc>
-    <lastmod>2026-12-12T19:17:35.811Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.068Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/开放词汇物体检测在机器人抓取中的应用与局限/</loc>
-    <lastmod>2026-12-12T19:17:35.893Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.168Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/手绘注释系统neatannotations集成与演示/</loc>
-    <lastmod>2026-12-12T19:17:35.969Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.266Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/把onedrive作为图床使用/</loc>
-    <lastmod>2026-12-12T19:17:36.043Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.362Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/接入塞壬唱片云端音频的实践记录/</loc>
-    <lastmod>2026-12-12T19:17:36.123Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.459Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/新机器环境配置踩坑记录tls吊销代理sac与构建链/</loc>
-    <lastmod>2026-12-12T19:17:36.204Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.559Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/方海/</loc>
-    <lastmod>2026-12-12T19:17:36.282Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.650Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/时间对齐全景从动作分块到自适应执行承诺与运行时验证/</loc>
-    <lastmod>2026-12-12T19:17:36.367Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.749Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/机器人操作任务中的奖励工程从稀疏奖励到密集奖励塑形/</loc>
-    <lastmod>2026-12-12T19:17:36.446Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.848Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/机械臂逆运动学求解解析法数值法与学习方法的工程权衡/</loc>
-    <lastmod>2026-12-12T19:17:36.525Z</lastmod>
+    <lastmod>2026-12-12T19:19:37.946Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/模仿学习三范式对比行为克隆dagger与逆强化学习/</loc>
-    <lastmod>2026-12-12T19:17:36.604Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.052Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/离线强化学习概述从bcq到decisiontransformer的演进/</loc>
-    <lastmod>2026-12-12T19:17:36.681Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.151Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/系统辨识systemidentification在sim2real中的作用与实践/</loc>
-    <lastmod>2026-12-12T19:17:36.758Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.247Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/经典寻路算法的原理性能对比与工程选型/</loc>
-    <lastmod>2026-12-12T19:17:36.836Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.344Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/触觉介入vla的时机之争触觉融合路线的一个思考/</loc>
-    <lastmod>2026-12-12T19:17:36.921Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.443Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/触觉融合的五条路线从传感器数据到接触智能的完整图谱/</loc>
-    <lastmod>2026-12-12T19:17:36.997Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.539Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/记忆与状态vla中历史信息的需求边界与本体感觉陷阱/</loc>
-    <lastmod>2026-12-12T19:17:37.077Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.638Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/课程学习curriculumlearning在机器人技能训练中的策略设计/</loc>
-    <lastmod>2026-12-12T19:17:37.163Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.738Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/轨迹优化方法概述chomp_trajopt与ilqr的对比/</loc>
-    <lastmod>2026-12-12T19:17:37.239Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.834Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/近端策略优化算法ppo的原理与关键设计解析/</loc>
-    <lastmod>2026-12-12T19:17:37.324Z</lastmod>
+    <lastmod>2026-12-12T19:19:38.934Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/长时域任务规划llm作为机器人高级规划器的可行性分析/</loc>
-    <lastmod>2026-12-12T19:17:37.414Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.035Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/阻抗控制与力位混合控制在精密操作中的原理与选型/</loc>
-    <lastmod>2026-12-12T19:17:37.493Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.132Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/posts/高速感知幻觉_速度与灰度对机器人尺寸估计影响的基准研究/</loc>
-    <lastmod>2026-12-12T19:17:37.571Z</lastmod>
+    <lastmod>2026-12-12T19:19:39.230Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/franka-manipulation/</loc>
-    <lastmod>2026-12-12T19:17:31.094Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.111Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/</loc>
-    <lastmod>2026-12-12T19:17:31.112Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.131Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/mobile-robot-navigation/</loc>
-    <lastmod>2026-12-12T19:17:31.095Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.114Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/orchard-yield-counting/</loc>
-    <lastmod>2026-12-12T19:17:31.097Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.116Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/p-c-coupling-robot/</loc>
-    <lastmod>2026-12-12T19:17:31.099Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.119Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/pacer-fellowship-intern/</loc>
-    <lastmod>2026-12-12T19:17:31.101Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.121Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/pacer-sensor-monitoring/</loc>
-    <lastmod>2026-12-12T19:17:31.107Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.124Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/projects/phoenix-care-assistant/</loc>
-    <lastmod>2026-12-12T19:17:31.109Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.127Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/</loc>
-    <lastmod>2026-12-12T19:17:31.148Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.171Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/markdown学习手册/</loc>
-    <lastmod>2026-12-12T19:17:31.136Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.154Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/sim2real 与仿真部署实战/</loc>
-    <lastmod>2026-12-12T19:17:31.139Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.159Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/vla 前沿文献解读/</loc>
-    <lastmod>2026-12-12T19:17:31.133Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.144Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/web前端与全栈工程/</loc>
-    <lastmod>2026-12-12T19:17:31.134Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.149Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/个人散文/</loc>
-    <lastmod>2026-12-12T19:17:31.140Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.161Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/具身感知与语言决策/</loc>
-    <lastmod>2026-12-12T19:17:31.135Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.151Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/机器人控制与运动规划/</loc>
-    <lastmod>2026-12-12T19:17:31.137Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.156Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/机器人系统工程与软硬件栈/</loc>
-    <lastmod>2026-12-12T19:17:31.133Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.146Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/series/策略学习：强化学习与模仿学习/</loc>
-    <lastmod>2026-12-12T19:17:31.138Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.158Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/action chunking/</loc>
-    <lastmod>2026-12-12T19:17:31.160Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.186Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/actor-critic/</loc>
-    <lastmod>2026-12-12T19:17:31.200Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.243Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/api/</loc>
-    <lastmod>2026-12-12T19:17:31.313Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.398Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/astro/</loc>
-    <lastmod>2026-12-12T19:17:31.258Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.329Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/a星算法/</loc>
-    <lastmod>2026-12-12T19:17:31.345Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.443Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/bcq/</loc>
-    <lastmod>2026-12-12T19:17:31.339Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.433Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/cbf/</loc>
-    <lastmod>2026-12-12T19:17:31.221Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.272Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/chomp/</loc>
-    <lastmod>2026-12-12T19:17:31.361Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.474Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/ci-cd/</loc>
-    <lastmod>2026-12-12T19:17:31.174Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.208Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/clip/</loc>
-    <lastmod>2026-12-12T19:17:31.307Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.389Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/contact-wam/</loc>
-    <lastmod>2026-12-12T19:17:31.231Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.290Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/cors/</loc>
-    <lastmod>2026-12-12T19:17:31.312Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.396Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/cql/</loc>
-    <lastmod>2026-12-12T19:17:31.340Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.434Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/css/</loc>
-    <lastmod>2026-12-12T19:17:31.273Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.353Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/dagger/</loc>
-    <lastmod>2026-12-12T19:17:31.335Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.429Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/decision transformer/</loc>
-    <lastmod>2026-12-12T19:17:31.341Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.436Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/diffusion policy/</loc>
-    <lastmod>2026-12-12T19:17:31.214Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.261Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/docker/</loc>
-    <lastmod>2026-12-12T19:17:31.164Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.193Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/droid/</loc>
-    <lastmod>2026-12-12T19:17:31.163Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.191Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/fci/</loc>
-    <lastmod>2026-12-12T19:17:31.170Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.201Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/flow matching/</loc>
-    <lastmod>2026-12-12T19:17:31.212Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.260Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/franka/</loc>
-    <lastmod>2026-12-12T19:17:31.167Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.196Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/github actions/</loc>
-    <lastmod>2026-12-12T19:17:31.173Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.206Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/github pages/</loc>
-    <lastmod>2026-12-12T19:17:31.176Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.211Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/ilqr/</loc>
-    <lastmod>2026-12-12T19:17:31.371Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.476Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/</loc>
-    <lastmod>2026-12-12T19:17:31.390Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.503Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/isaac gym/</loc>
-    <lastmod>2026-12-12T19:17:31.255Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.325Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/javascript/</loc>
-    <lastmod>2026-12-12T19:17:31.271Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.351Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/language-conditioned/</loc>
-    <lastmod>2026-12-12T19:17:31.177Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.213Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/linux rt/</loc>
-    <lastmod>2026-12-12T19:17:31.295Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.373Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/llm/</loc>
-    <lastmod>2026-12-12T19:17:31.375Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.482Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/lora/</loc>
-    <lastmod>2026-12-12T19:17:31.225Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.280Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/markdown/</loc>
-    <lastmod>2026-12-12T19:17:31.181Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.217Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/material design/</loc>
-    <lastmod>2026-12-12T19:17:31.288Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.364Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/mujoco/</loc>
-    <lastmod>2026-12-12T19:17:31.256Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.326Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/obsidian/</loc>
-    <lastmod>2026-12-12T19:17:31.182Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.226Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/onedrive/</loc>
-    <lastmod>2026-12-12T19:17:31.310Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.393Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/openpi/</loc>
-    <lastmod>2026-12-12T19:17:31.166Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.195Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/pacer/</loc>
-    <lastmod>2026-12-12T19:17:31.239Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.302Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/polymetis/</loc>
-    <lastmod>2026-12-12T19:17:31.168Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.198Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/ppo/</loc>
-    <lastmod>2026-12-12T19:17:31.372Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.478Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/prm/</loc>
-    <lastmod>2026-12-12T19:17:31.185Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.231Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/rgb-d/</loc>
-    <lastmod>2026-12-12T19:17:31.267Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.346Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/rosetta touch/</loc>
-    <lastmod>2026-12-12T19:17:31.244Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.309Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/rrt/</loc>
-    <lastmod>2026-12-12T19:17:31.184Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.229Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/rt-2/</loc>
-    <lastmod>2026-12-12T19:17:31.216Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.265Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/rt2c/</loc>
-    <lastmod>2026-12-12T19:17:31.245Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.310Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/rua/</loc>
-    <lastmod>2026-12-12T19:17:31.246Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.312Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/sac/</loc>
-    <lastmod>2026-12-12T19:17:31.189Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.237Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/sapien/</loc>
-    <lastmod>2026-12-12T19:17:31.257Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.328Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/sim2real/</loc>
-    <lastmod>2026-12-12T19:17:31.202Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.245Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/smart app control/</loc>
-    <lastmod>2026-12-12T19:17:31.317Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.404Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/svg/</loc>
-    <lastmod>2026-12-12T19:17:31.289Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.365Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/teacher-student/</loc>
-    <lastmod>2026-12-12T19:17:31.205Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.250Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/ticktac/</loc>
-    <lastmod>2026-12-12T19:17:31.252Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.321Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/tokenization/</loc>
-    <lastmod>2026-12-12T19:17:31.275Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.356Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/trajopt/</loc>
-    <lastmod>2026-12-12T19:17:31.370Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.475Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/transformer/</loc>
-    <lastmod>2026-12-12T19:17:31.299Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.379Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/vla/</loc>
-    <lastmod>2026-12-12T19:17:31.160Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.184Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/vlm/</loc>
-    <lastmod>2026-12-12T19:17:31.223Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.276Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/windows/</loc>
-    <lastmod>2026-12-12T19:17:31.314Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.400Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/π0/</loc>
-    <lastmod>2026-12-12T19:17:31.217Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.266Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/世界动作模型/</loc>
-    <lastmod>2026-12-12T19:17:31.229Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.287Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/世界模型/</loc>
-    <lastmod>2026-12-12T19:17:31.351Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.459Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/主题/</loc>
-    <lastmod>2026-12-12T19:17:31.280Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.362Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/交互设计/</loc>
-    <lastmod>2026-12-12T19:17:31.237Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.300Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/代理/</loc>
-    <lastmod>2026-12-12T19:17:31.316Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.402Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/任务规划/</loc>
-    <lastmod>2026-12-12T19:17:31.376Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.484Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/仿真/</loc>
-    <lastmod>2026-12-12T19:17:31.203Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.247Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/仿真器/</loc>
-    <lastmod>2026-12-12T19:17:31.254Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.324Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/传感器标定/</loc>
-    <lastmod>2026-12-12T19:17:31.234Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.294Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/传感器校准/</loc>
-    <lastmod>2026-12-12T19:17:31.382Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.493Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/位置控制/</loc>
-    <lastmod>2026-12-12T19:17:31.380Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.490Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/信号处理/</loc>
-    <lastmod>2026-12-12T19:17:31.253Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.322Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/信号衰减/</loc>
-    <lastmod>2026-12-12T19:17:31.385Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.497Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/具身感知/</loc>
-    <lastmod>2026-12-12T19:17:31.384Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.496Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/具身智能/</loc>
-    <lastmod>2026-12-12T19:17:31.161Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.188Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/分层控制/</loc>
-    <lastmod>2026-12-12T19:17:31.377Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.485Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/前端/</loc>
-    <lastmod>2026-12-12T19:17:31.264Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.334Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/力控制/</loc>
-    <lastmod>2026-12-12T19:17:31.235Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.296Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/动作表示/</loc>
-    <lastmod>2026-12-12T19:17:31.274Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.355Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/博客/</loc>
-    <lastmod>2026-12-12T19:17:31.259Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.331Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/参数估计/</loc>
-    <lastmod>2026-12-12T19:17:31.342Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.439Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/参数共享/</loc>
-    <lastmod>2026-12-12T19:17:31.297Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.376Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/后训练/</loc>
-    <lastmod>2026-12-12T19:17:31.300Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.380Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/图床/</loc>
-    <lastmod>2026-12-12T19:17:31.309Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.392Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/图搜索/</loc>
-    <lastmod>2026-12-12T19:17:31.346Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.444Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/坐标投影/</loc>
-    <lastmod>2026-12-12T19:17:31.291Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.367Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/域迁移/</loc>
-    <lastmod>2026-12-12T19:17:31.204Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.248Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/域随机化/</loc>
-    <lastmod>2026-12-12T19:17:31.292Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.369Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/多任务学习/</loc>
-    <lastmod>2026-12-12T19:17:31.296Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.375Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/多传感器融合/</loc>
-    <lastmod>2026-12-12T19:17:31.241Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.305Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/多模态/</loc>
-    <lastmod>2026-12-12T19:17:31.180Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.216Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/多模态融合/</loc>
-    <lastmod>2026-12-12T19:17:31.352Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.461Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/大模型/</loc>
-    <lastmod>2026-12-12T19:17:31.218Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.267Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/失败恢复/</loc>
-    <lastmod>2026-12-12T19:17:31.301Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.382Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/夹爪/</loc>
-    <lastmod>2026-12-12T19:17:31.232Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.293Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/奖励塑形/</loc>
-    <lastmod>2026-12-12T19:17:31.331Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.423Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/奖励工程/</loc>
-    <lastmod>2026-12-12T19:17:31.330Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.421Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/安全对齐/</loc>
-    <lastmod>2026-12-12T19:17:31.219Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.269Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/安全控制/</loc>
-    <lastmod>2026-12-12T19:17:31.220Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.270Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/实时内核/</loc>
-    <lastmod>2026-12-12T19:17:31.294Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.372Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/实时控制/</loc>
-    <lastmod>2026-12-12T19:17:31.211Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.258Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/实验设计/</loc>
-    <lastmod>2026-12-12T19:17:31.250Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.318Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/容器化/</loc>
-    <lastmod>2026-12-12T19:17:31.169Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.200Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/寻路/</loc>
-    <lastmod>2026-12-12T19:17:31.344Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.442Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/小说/</loc>
-    <lastmod>2026-12-12T19:17:31.320Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.408Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/屏蔽机制/</loc>
-    <lastmod>2026-12-12T19:17:31.222Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.274Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/开发环境/</loc>
-    <lastmod>2026-12-12T19:17:31.315Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.401Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/开放词汇/</loc>
-    <lastmod>2026-12-12T19:17:31.306Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.388Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/异步推理/</loc>
-    <lastmod>2026-12-12T19:17:31.327Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.416Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/异步架构/</loc>
-    <lastmod>2026-12-12T19:17:31.210Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.256Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/强化学习/</loc>
-    <lastmod>2026-12-12T19:17:31.190Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.239Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/忒修斯之船/</loc>
-    <lastmod>2026-12-12T19:17:31.322Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.411Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/技能训练/</loc>
-    <lastmod>2026-12-12T19:17:31.359Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.471Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/抓取/</loc>
-    <lastmod>2026-12-12T19:17:31.251Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.319Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/排错/</loc>
-    <lastmod>2026-12-12T19:17:31.319Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.407Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/接触丰富操作/</loc>
-    <lastmod>2026-12-12T19:17:31.350Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.449Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/接触操作/</loc>
-    <lastmod>2026-12-12T19:17:31.230Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.289Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/控制/</loc>
-    <lastmod>2026-12-12T19:17:31.162Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.190Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/推理延迟/</loc>
-    <lastmod>2026-12-12T19:17:31.209Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.254Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/故障注入/</loc>
-    <lastmod>2026-12-12T19:17:31.240Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.303Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/故障诊断/</loc>
-    <lastmod>2026-12-12T19:17:31.242Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.306Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/数据集/</loc>
-    <lastmod>2026-12-12T19:17:31.243Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.307Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/时间对齐/</loc>
-    <lastmod>2026-12-12T19:17:31.328Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.418Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/最大熵/</loc>
-    <lastmod>2026-12-12T19:17:31.191Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.240Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/本体感觉/</loc>
-    <lastmod>2026-12-12T19:17:31.356Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.467Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/机器人/</loc>
-    <lastmod>2026-12-12T19:17:31.186Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.233Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/机器人抓取/</loc>
-    <lastmod>2026-12-12T19:17:31.247Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.313Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/机器人控制/</loc>
-    <lastmod>2026-12-12T19:17:31.171Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.203Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/机器学习/</loc>
-    <lastmod>2026-12-12T19:17:31.374Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.481Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/机械臂/</loc>
-    <lastmod>2026-12-12T19:17:31.332Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.424Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/构建链/</loc>
-    <lastmod>2026-12-12T19:17:31.318Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.405Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/柔顺控制/</loc>
-    <lastmod>2026-12-12T19:17:31.381Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.491Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/梯度冲突/</loc>
-    <lastmod>2026-12-12T19:17:31.298Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.377Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/模仿学习/</loc>
-    <lastmod>2026-12-12T19:17:31.248Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.315Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/泛化/</loc>
-    <lastmod>2026-12-12T19:17:31.293Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.370Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/注释系统/</loc>
-    <lastmod>2026-12-12T19:17:31.308Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.391Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/游戏开发/</loc>
-    <lastmod>2026-12-12T19:17:31.347Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.446Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/点云/</loc>
-    <lastmod>2026-12-12T19:17:31.268Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.347Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/物体检测/</loc>
-    <lastmod>2026-12-12T19:17:31.305Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.386Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/状态表示/</loc>
-    <lastmod>2026-12-12T19:17:31.354Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.464Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/生成模型/</loc>
-    <lastmod>2026-12-12T19:17:31.215Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.263Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/离线强化学习/</loc>
-    <lastmod>2026-12-12T19:17:31.338Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.431Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/空间泛化/</loc>
-    <lastmod>2026-12-12T19:17:31.357Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.468Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/策略学习/</loc>
-    <lastmod>2026-12-12T19:17:31.178Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.214Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/策略梯度/</loc>
-    <lastmod>2026-12-12T19:17:31.373Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.479Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/策略迁移/</loc>
-    <lastmod>2026-12-12T19:17:31.208Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.253Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/算法/</loc>
-    <lastmod>2026-12-12T19:17:31.343Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.440Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/系统辨识/</loc>
-    <lastmod>2026-12-12T19:17:31.342Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.437Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/自适应/</loc>
-    <lastmod>2026-12-12T19:17:31.304Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.385Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/自适应执行/</loc>
-    <lastmod>2026-12-12T19:17:31.329Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.420Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/蒸馏/</loc>
-    <lastmod>2026-12-12T19:17:31.206Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.251Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/行为克隆/</loc>
-    <lastmod>2026-12-12T19:17:31.334Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.427Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/行为抽象/</loc>
-    <lastmod>2026-12-12T19:17:31.276Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.358Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/表征学习/</loc>
-    <lastmod>2026-12-12T19:17:31.249Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.316Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/表示学习/</loc>
-    <lastmod>2026-12-12T19:17:31.226Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.282Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/观测空间/</loc>
-    <lastmod>2026-12-12T19:17:31.265Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.336Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/触觉传感/</loc>
-    <lastmod>2026-12-12T19:17:31.270Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.350Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/触觉感知/</loc>
-    <lastmod>2026-12-12T19:17:31.228Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.285Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/触觉融合/</loc>
-    <lastmod>2026-12-12T19:17:31.349Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.448Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/记忆机制/</loc>
-    <lastmod>2026-12-12T19:17:31.353Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.462Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/设计/</loc>
-    <lastmod>2026-12-12T19:17:31.278Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.361Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/课程学习/</loc>
-    <lastmod>2026-12-12T19:17:31.358Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.469Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/轨迹优化/</loc>
-    <lastmod>2026-12-12T19:17:31.360Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.472Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/轮回/</loc>
-    <lastmod>2026-12-12T19:17:31.323Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.413Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/软件栈/</loc>
-    <lastmod>2026-12-12T19:17:31.172Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.205Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/迁移学习/</loc>
-    <lastmod>2026-12-12T19:17:31.224Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.278Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/运动学/</loc>
-    <lastmod>2026-12-12T19:17:31.333Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.426Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/运动控制/</loc>
-    <lastmod>2026-12-12T19:17:31.383Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.494Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/运动模式/</loc>
-    <lastmod>2026-12-12T19:17:31.277Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.359Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/运动规划/</loc>
-    <lastmod>2026-12-12T19:17:31.183Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.228Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/运行时智能/</loc>
-    <lastmod>2026-12-12T19:17:31.302Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.383Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/连续控制/</loc>
-    <lastmod>2026-12-12T19:17:31.192Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.242Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/逆强化学习/</loc>
-    <lastmod>2026-12-12T19:17:31.336Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.430Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/逆运动学/</loc>
-    <lastmod>2026-12-12T19:17:31.236Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.298Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/部分可观测/</loc>
-    <lastmod>2026-12-12T19:17:31.355Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.465Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/部署/</loc>
-    <lastmod>2026-12-12T19:17:31.175Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.210Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/采样规划/</loc>
-    <lastmod>2026-12-12T19:17:31.187Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.234Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/长时域/</loc>
-    <lastmod>2026-12-12T19:17:31.378Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.487Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/阻抗控制/</loc>
-    <lastmod>2026-12-12T19:17:31.379Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.488Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/随笔/</loc>
-    <lastmod>2026-12-12T19:17:31.321Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.410Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/静态网站/</loc>
-    <lastmod>2026-12-12T19:17:31.262Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.333Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/tags/音乐/</loc>
-    <lastmod>2026-12-12T19:17:31.311Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.395Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xleave.github.io/timeline/</loc>
-    <lastmod>2026-12-12T19:17:31.395Z</lastmod>
+    <lastmod>2026-12-12T19:19:30.508Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
