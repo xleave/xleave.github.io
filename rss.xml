@@ -5,28 +5,28 @@
     <description>Y4n-CI 的个人博客，记录程序与生活，发现更有趣的世界。</description>
     <link>https://xleave.github.io</link>
     <atom:link href="https://xleave.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 07:23:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:27:08 GMT</lastBuildDate>
     
     <item>
-      <title>机器人能等模型多久？从三篇 RUA 论文看决策与执行</title>
+      <title>机器人能等模型多久？三种 RUA 的决策与执行</title>
       <link>https://xleave.github.io/posts/rua-runtime-decisions</link>
       <guid>https://xleave.github.io/posts/rua-runtime-decisions</guid>
       <pubDate>Sat, 12 Dec 2026 06:20:00 GMT</pubDate>
-      <description>同一组抓放任务，允许暂停仿真时能全部完成，计入推理时间后却一次也没赶上。沿着 Fast-RUA、FlashRUA 和 Unified-RUA 的执行过程，看看时间花在了哪里。</description>
+      <description>在同一组抓放任务里，Fast-RUA-27B 不限时完成了全部 42 次，限时 15 秒却无一次完成。对照 Fast-RUA、FlashRUA 和 Unified-RUA，看看机器人在等模型、等工具，还是在等上一段动作执行完。</description>
     </item>
     <item>
-      <title>读 TACMI：插销抵住孔边，VLA 给出的八个动作该选哪一个？</title>
+      <title>TACMI 的插销实验：用触觉筛选 VLA 的候选动作</title>
       <link>https://xleave.github.io/posts/tacmi-contact-retrieval</link>
       <guid>https://xleave.github.io/posts/tacmi-contact-retrieval</guid>
       <pubDate>Sat, 12 Dec 2026 03:40:00 GMT</pubDate>
-      <description>TACMI 用触觉给 VLA 的候选动作排序。方形插销实验中，保留纠偏片段的记忆库让机器人在 32 次尝试中多成功了 4 次。</description>
+      <description>插销卡在孔口，视觉策略采出了八个动作。TACMI 从记忆库里检索相似的接触片段，给这八个动作排序。加入纠偏示教后，32 次尝试里多成功了 4 次。</description>
     </item>
     <item>
-      <title>读 Tacinf：机器人把饼干放进了篮子，它听懂了「轻一点」吗？</title>
+      <title>从仿真到真机，Tacinf 的两档握力还差多少？</title>
       <link>https://xleave.github.io/posts/tacinf-grip-force</link>
       <guid>https://xleave.github.io/posts/tacinf-grip-force</guid>
       <pubDate>Sat, 12 Dec 2026 01:15:00 GMT</pubDate>
-      <description>Tacinf 的抓取实验里，同一策略在仿真中能把两档握力拉开 17.07 N，到了真机只差 0.60 N。沿着目标力、反馈和实测值，看看成功率漏掉了什么。</description>
+      <description>同样是把饼干放进篮子，夹紧与轻夹的平均握力在仿真中相差 17.07 N，到了真机只差 0.60 N。要解释这段差距，还得区分策略输出的目标力和指尖实测的握力。</description>
     </item>
     <item>
       <title>新机器环境配置踩坑记录：TLS 吊销、代理、Smart App Control 与构建链</title>
