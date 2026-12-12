@@ -1,0 +1,1 @@
+class t extends HTMLElement{connectedCallback(){const e=this.querySelector("input");this.querySelector("button").onclick=()=>{e.value="",e.dispatchEvent(new Event("input",{bubbles:!0})),e.focus({preventScroll:!0})}}}customElements.get("directory-search")||customElements.define("directory-search",t);
