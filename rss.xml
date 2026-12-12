@@ -5,21 +5,42 @@
     <description>Y4n-CI 的个人博客，记录程序与生活，发现更有趣的世界。</description>
     <link>https://xleave.github.io</link>
     <atom:link href="https://xleave.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 02:16:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:23:18 GMT</lastBuildDate>
     
+    <item>
+      <title>机器人能等模型多久？从三篇 RUA 论文看决策与执行</title>
+      <link>https://xleave.github.io/posts/rua-runtime-decisions</link>
+      <guid>https://xleave.github.io/posts/rua-runtime-decisions</guid>
+      <pubDate>Sat, 12 Dec 2026 06:20:00 GMT</pubDate>
+      <description>同一组抓放任务，允许暂停仿真时能全部完成，计入推理时间后却一次也没赶上。沿着 Fast-RUA、FlashRUA 和 Unified-RUA 的执行过程，看看时间花在了哪里。</description>
+    </item>
+    <item>
+      <title>读 TACMI：插销抵住孔边，VLA 给出的八个动作该选哪一个？</title>
+      <link>https://xleave.github.io/posts/tacmi-contact-retrieval</link>
+      <guid>https://xleave.github.io/posts/tacmi-contact-retrieval</guid>
+      <pubDate>Sat, 12 Dec 2026 03:40:00 GMT</pubDate>
+      <description>TACMI 用触觉给 VLA 的候选动作排序。方形插销实验中，保留纠偏片段的记忆库让机器人在 32 次尝试中多成功了 4 次。</description>
+    </item>
+    <item>
+      <title>读 Tacinf：机器人把饼干放进了篮子，它听懂了「轻一点」吗？</title>
+      <link>https://xleave.github.io/posts/tacinf-grip-force</link>
+      <guid>https://xleave.github.io/posts/tacinf-grip-force</guid>
+      <pubDate>Sat, 12 Dec 2026 01:15:00 GMT</pubDate>
+      <description>Tacinf 的抓取实验里，同一策略在仿真中能把两档握力拉开 17.07 N，到了真机只差 0.60 N。沿着目标力、反馈和实测值，看看成功率漏掉了什么。</description>
+    </item>
     <item>
       <title>新机器环境配置踩坑记录：TLS 吊销、代理、Smart App Control 与构建链</title>
       <link>https://xleave.github.io/posts/%E6%96%B0%E6%9C%BA%E5%99%A8%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95tls%E5%90%8A%E9%94%80%E4%BB%A3%E7%90%86sac%E4%B8%8E%E6%9E%84%E5%BB%BA%E9%93%BE</link>
       <guid>https://xleave.github.io/posts/%E6%96%B0%E6%9C%BA%E5%99%A8%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95tls%E5%90%8A%E9%94%80%E4%BB%A3%E7%90%86sac%E4%B8%8E%E6%9E%84%E5%BB%BA%E9%93%BE</guid>
       <pubDate>Mon, 05 Oct 2026 01:30:00 GMT</pubDate>
-      <description>记录在新 Windows 机器上配置 Node 工具链与博客构建链时踩到的五个坑：TLS 吊销检查离线、winget/GitHub 直连失败、Smart App Control 拦截未签名原生模块、rollup 的 WASM 替代方案，以及徽章生成器的&quot;生成物所有权&quot;问题。重点不在结论，而在每个坑从误判到定位的过程。</description>
+      <description>在新 Windows 机器上搭建博客环境，依次排查 TLS 证书吊销检查、命令行代理、原生模块加载、Rollup 的 WASM 替代方案和构建时缺失的文章徽章。</description>
     </item>
     <item>
       <title>触觉介入 VLA 的时机之争：触觉融合路线的一个思考</title>
       <link>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E4%BB%8B%E5%85%A5vla%E7%9A%84%E6%97%B6%E6%9C%BA%E4%B9%8B%E4%BA%89%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E8%B7%AF%E7%BA%BF%E7%9A%84%E4%B8%80%E4%B8%AA%E6%80%9D%E8%80%83</link>
       <guid>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E4%BB%8B%E5%85%A5vla%E7%9A%84%E6%97%B6%E6%9C%BA%E4%B9%8B%E4%BA%89%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E8%B7%AF%E7%BA%BF%E7%9A%84%E4%B8%80%E4%B8%AA%E6%80%9D%E8%80%83</guid>
       <pubDate>Mon, 05 Oct 2026 00:30:00 GMT</pubDate>
-      <description>从 HapticVLA、Uni-VLaT、Visible Touch、HapTile 四项工作出发，讨论触觉应该在 VLA 的哪个时机介入——是推理时的输入模态、训练时的监督信号，还是数据采集端的先验，以及这个选择如何反过来决定触觉信号的形状。</description>
+      <description>HapticVLA 在训练时用触觉，Uni-VLaT 预测未来接触，Visible Touch 把接触画进图像，HapTile 把反馈传给示教者。沿着一次抓取看这四种选择各自解决什么问题。</description>
     </item>
     <item>
       <title>VLA 系统安全：从约束学习到运行时屏蔽的分层防护体系</title>
@@ -33,14 +54,14 @@
       <link>https://xleave.github.io/posts/%E5%A4%B1%E8%B4%A5%E4%B8%8D%E6%98%AF%E7%BB%88%E7%82%B9vla%E5%90%8E%E8%AE%AD%E7%BB%83%E5%9C%A8%E7%BA%BF%E9%80%82%E5%BA%94%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E6%99%BA%E8%83%BD%E7%9A%84%E6%96%B0%E8%8C%83%E5%BC%8F</link>
       <guid>https://xleave.github.io/posts/%E5%A4%B1%E8%B4%A5%E4%B8%8D%E6%98%AF%E7%BB%88%E7%82%B9vla%E5%90%8E%E8%AE%AD%E7%BB%83%E5%9C%A8%E7%BA%BF%E9%80%82%E5%BA%94%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E6%99%BA%E8%83%BD%E7%9A%84%E6%96%B0%E8%8C%83%E5%BC%8F</guid>
       <pubDate>Mon, 10 Aug 2026 13:00:00 GMT</pubDate>
-      <description>梳理 VLA 从&quot;训练完毕直接部署&quot;走向&quot;持续适应与运行时智能&quot;的 13 篇核心论文：包括失败轨迹复用、RL 外部转向、运行时验证和模态自适应。</description>
+      <description>从失败轨迹复用、强化学习纠偏到运行时验证，读 13 篇论文，比较机器人策略在训练后还能从哪些环节改进。</description>
     </item>
     <item>
       <title>触觉融合的五条路线：从传感器数据到接触智能的完整图谱</title>
       <link>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E7%9A%84%E4%BA%94%E6%9D%A1%E8%B7%AF%E7%BA%BF%E4%BB%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E5%88%B0%E6%8E%A5%E8%A7%A6%E6%99%BA%E8%83%BD%E7%9A%84%E5%AE%8C%E6%95%B4%E5%9B%BE%E8%B0%B1</link>
       <guid>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E7%9A%84%E4%BA%94%E6%9D%A1%E8%B7%AF%E7%BA%BF%E4%BB%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E5%88%B0%E6%8E%A5%E8%A7%A6%E6%99%BA%E8%83%BD%E7%9A%84%E5%AE%8C%E6%95%B4%E5%9B%BE%E8%B0%B1</guid>
       <pubDate>Wed, 05 Aug 2026 10:45:00 GMT</pubDate>
-      <description>系统梳理 VLA 中触觉融合的 13 篇核心论文，归纳出五种不同的融合路线——动作侧融合、高频独立专家、骨干调制、深度多模态融合和表示对齐监督，并分析各路线的适用场景。</description>
+      <description>同一份触觉数据，可以直接修正动作，也可以用来训练中间层。结合 13 篇论文，比较动作侧融合、高频触觉专家、骨干调制、深度融合和表示对齐监督。</description>
     </item>
     <item>
       <title>记忆与状态：VLA 中历史信息的需求边界与本体感觉陷阱</title>
@@ -89,7 +110,7 @@
       <link>https://xleave.github.io/posts/interactive-robotics-and-tools-demo</link>
       <guid>https://xleave.github.io/posts/interactive-robotics-and-tools-demo</guid>
       <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Deep integration of six interactive engineering components: 2-DOF IK solver, A*/Dijkstra pathfinding, SO(3) rotation matrix visualizer, Web Serial console, code scrollytelling engine, and RSVP speed reader.</description>
+      <description>用 12 组交互示例练习机械臂逆解、网格寻路、三维旋转和卡尔曼滤波，也可以试用串口控制台、逐行代码讲解和论文闪阅工具。</description>
     </item>
     <item>
       <title>轨迹优化方法概述：CHOMP、TrajOpt 与 iLQR 的对比</title>
@@ -292,7 +313,7 @@
       <link>https://xleave.github.io/posts/%E9%AB%98%E9%80%9F%E6%84%9F%E7%9F%A5%E5%B9%BB%E8%A7%89_%E9%80%9F%E5%BA%A6%E4%B8%8E%E7%81%B0%E5%BA%A6%E5%AF%B9%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B0%BA%E5%AF%B8%E4%BC%B0%E8%AE%A1%E5%BD%B1%E5%93%8D%E7%9A%84%E5%9F%BA%E5%87%86%E7%A0%94%E7%A9%B6</link>
       <guid>https://xleave.github.io/posts/%E9%AB%98%E9%80%9F%E6%84%9F%E7%9F%A5%E5%B9%BB%E8%A7%89_%E9%80%9F%E5%BA%A6%E4%B8%8E%E7%81%B0%E5%BA%A6%E5%AF%B9%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B0%BA%E5%AF%B8%E4%BC%B0%E8%AE%A1%E5%BD%B1%E5%93%8D%E7%9A%84%E5%9F%BA%E5%87%86%E7%A0%94%E7%A9%B6</guid>
       <pubDate>Tue, 23 Jun 2026 03:00:00 GMT</pubDate>
-      <description>本文定量研究了移动机器人在运动过程中速度与目标反射对比度（灰度）对红外传感器测量精度的交互耦合影响，利用 Pololu 3Pi+ 移动平台揭示了低对比度目标在高车速下的信号衰减和“感知崩溃”现象。</description>
+      <description>Pololu 3Pi+ 小车以四种速度驶过深浅不同的条带。360 次测量中，深浅条带的平均测宽误差相差最多 5.71 mm，出现在 115 mm/s。</description>
     </item>
     <item>
       <title>基于 PI05 VLA 机器人策略的 Franka 实时控制中 RT 内核的必要性解析</title>
