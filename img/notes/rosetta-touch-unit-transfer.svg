@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" width="840" height="410" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">法向力预测 · R²</title>
+  <desc id="desc">训练用指尖 0.95。新指尖 A 0.62。新指尖 B -0.02</desc>
+  <rect x="0" y="0" width="840" height="410" rx="4" fill="#f6ede2" opacity="1"/>
+  <text x="40" y="61" font-size="32" text-anchor="start" font-weight="700" fill="#814628">法向力预测 · R²</text>
+  <rect x="40" y="88" width="760" height="2" rx="1" fill="#a67550" opacity="0.36"/>
+  <text x="800" y="60" font-size="26" text-anchor="end" font-weight="500" fill="#814628">DIGIT</text>
+  <rect x="308" y="110" width="2" height="259" rx="4" fill="#a67550" opacity="0.75"/>
+  <text x="309" y="395" font-size="21" text-anchor="middle" font-weight="500" fill="#814628">0</text>
+  <text x="699" y="395" font-size="21" text-anchor="middle" font-weight="500" fill="#814628">1</text>
+  <text x="40" y="161" font-size="27" text-anchor="start" font-weight="500" fill="#814628">训练用指尖</text>
+  <rect x="309" y="141" width="390" height="20" rx="4" fill="#a67550" opacity="0.15"/>
+  <rect x="309" y="141" width="370.5" height="20" rx="4" fill="#814628" opacity="1"/>
+  <text x="802" y="161" font-size="28" text-anchor="end" font-weight="700" fill="#814628">0.95</text>
+  <text x="40" y="256" font-size="27" text-anchor="start" font-weight="500" fill="#814628">新指尖 A</text>
+  <rect x="309" y="236" width="390" height="20" rx="4" fill="#a67550" opacity="0.15"/>
+  <rect x="309" y="236" width="241.8" height="20" rx="4" fill="#814628" opacity="1"/>
+  <text x="802" y="256" font-size="28" text-anchor="end" font-weight="700" fill="#814628">0.62</text>
+  <text x="40" y="351" font-size="27" text-anchor="start" font-weight="500" fill="#814628">新指尖 B</text>
+  <rect x="309" y="331" width="390" height="20" rx="4" fill="#a67550" opacity="0.15"/>
+  <rect x="301.2" y="331" width="7.8" height="20" rx="4" fill="#814628" opacity="1"/>
+  <text x="802" y="351" font-size="28" text-anchor="end" font-weight="700" fill="#814628">−0.02</text>
+</svg>

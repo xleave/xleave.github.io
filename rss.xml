@@ -5,8 +5,29 @@
     <description>Y4n-CI 的个人博客，记录程序与生活，发现更有趣的世界。</description>
     <link>https://xleave.github.io</link>
     <atom:link href="https://xleave.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 15:57:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:30:07 GMT</lastBuildDate>
     
+    <item>
+      <title>把触觉停在规划开始那一刻，RT²C 还能发好三张牌吗？</title>
+      <link>https://xleave.github.io/posts/rt2c-feedback-age</link>
+      <guid>https://xleave.github.io/posts/rt2c-feedback-age</guid>
+      <pubDate>Sat, 12 Dec 2026 16:08:00 GMT</pubDate>
+      <description>RT²C 把触觉冻结在主模型收到请求的那一刻，发牌和搬蓝莓各少成功了 6 轮，拧灯泡没变。这组消融比十项任务的平均分更适合判断何时要更新触觉。</description>
+    </item>
+    <item>
+      <title>TickTac 分对了 25 次，物体都送到了吗？</title>
+      <link>https://xleave.github.io/posts/ticktac-pressure-history</link>
+      <guid>https://xleave.github.io/posts/ticktac-pressure-history</guid>
+      <pubDate>Sat, 12 Dec 2026 16:06:00 GMT</pubDate>
+      <description>分拣、搬运和控制压力，在 TickTac 里有三种不同的计分方式。把螺丝袋掉落的八次找出来，才知道 83.3% 能回答什么问题。</description>
+    </item>
+    <item>
+      <title>换一颗同型号的指尖，Rosetta Touch 还能读准力吗？</title>
+      <link>https://xleave.github.io/posts/rosetta-touch-unit-transfer</link>
+      <guid>https://xleave.github.io/posts/rosetta-touch-unit-transfer</guid>
+      <pubDate>Sat, 12 Dec 2026 16:04:00 GMT</pubDate>
+      <description>Rosetta Touch 用相同的力轨迹配对三类触觉传感器。跨型号共用读出头的结果很好，换一颗没参与训练的 DIGIT，法向力预测却掉到了负的 R²。</description>
+    </item>
     <item>
       <title>机器人能等模型多久？三种 RUA 的决策与执行</title>
       <link>https://xleave.github.io/posts/rua-runtime-decisions</link>
@@ -19,7 +40,7 @@
       <link>https://xleave.github.io/posts/tacmi-contact-retrieval</link>
       <guid>https://xleave.github.io/posts/tacmi-contact-retrieval</guid>
       <pubDate>Sat, 12 Dec 2026 03:40:00 GMT</pubDate>
-      <description>插销卡在孔口，视觉策略采出了八个动作。TACMI 从记忆库里检索相似的接触片段，给这八个动作排序。加入纠偏示教后，32 次尝试里多成功了 4 次。</description>
+      <description>TACMI 用触觉给八个候选动作排序。方形插销实验固定了策略，用两批独立采集的示教分别建库。常规库成功 23 次，含纠偏动作的库成功 27 次，每组各试 32 次。</description>
     </item>
     <item>
       <title>从仿真到真机，Tacinf 的两档握力还差多少？</title>
@@ -50,32 +71,32 @@
       <description>以一次抓取为例，比较 SafeVLA、推理时安全层、控制屏障函数和备用控制器各自能检查什么，以及哪些条件会让判断失效。</description>
     </item>
     <item>
-      <title>失败不是终点：VLA 后训练、在线适应与运行时智能的新范式</title>
+      <title>VLA 抓取失败时，警报还来得及吗？</title>
       <link>https://xleave.github.io/posts/%E5%A4%B1%E8%B4%A5%E4%B8%8D%E6%98%AF%E7%BB%88%E7%82%B9vla%E5%90%8E%E8%AE%AD%E7%BB%83%E5%9C%A8%E7%BA%BF%E9%80%82%E5%BA%94%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E6%99%BA%E8%83%BD%E7%9A%84%E6%96%B0%E8%8C%83%E5%BC%8F</link>
       <guid>https://xleave.github.io/posts/%E5%A4%B1%E8%B4%A5%E4%B8%8D%E6%98%AF%E7%BB%88%E7%82%B9vla%E5%90%8E%E8%AE%AD%E7%BB%83%E5%9C%A8%E7%BA%BF%E9%80%82%E5%BA%94%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E6%99%BA%E8%83%BD%E7%9A%84%E6%96%B0%E8%8C%83%E5%BC%8F</guid>
       <pubDate>Mon, 10 Aug 2026 13:00:00 GMT</pubDate>
-      <description>从失败轨迹复用、强化学习纠偏到运行时验证，读 13 篇论文，比较机器人策略在训练后还能从哪些环节改进。</description>
+      <description>杯子滑出了夹爪，可能是没有报警、报得太晚，或夹爪来不及响应。借这个例子看失败检测、动作恢复和离线纠偏分别能解决哪一段问题。</description>
     </item>
     <item>
       <title>触觉融合的五条路线：从传感器数据到接触智能的完整图谱</title>
       <link>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E7%9A%84%E4%BA%94%E6%9D%A1%E8%B7%AF%E7%BA%BF%E4%BB%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E5%88%B0%E6%8E%A5%E8%A7%A6%E6%99%BA%E8%83%BD%E7%9A%84%E5%AE%8C%E6%95%B4%E5%9B%BE%E8%B0%B1</link>
       <guid>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E7%9A%84%E4%BA%94%E6%9D%A1%E8%B7%AF%E7%BA%BF%E4%BB%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E5%88%B0%E6%8E%A5%E8%A7%A6%E6%99%BA%E8%83%BD%E7%9A%84%E5%AE%8C%E6%95%B4%E5%9B%BE%E8%B0%B1</guid>
       <pubDate>Wed, 05 Aug 2026 10:45:00 GMT</pubDate>
-      <description>同一份触觉数据，可以直接修正动作，也可以用来训练中间层。结合 13 篇论文，比较动作侧融合、高频触觉专家、骨干调制、深度融合和表示对齐监督。</description>
+      <description>触觉可以改变动作，也可以给训练提供监督。用 T-Rex 的块内更新和 LTP 的五项真机任务，比较执行时谁读传感器、训练时哪一层预测接触。</description>
     </item>
     <item>
       <title>记忆与状态：VLA 中历史信息的需求边界与本体感觉陷阱</title>
       <link>https://xleave.github.io/posts/%E8%AE%B0%E5%BF%86%E4%B8%8E%E7%8A%B6%E6%80%81vla%E4%B8%AD%E5%8E%86%E5%8F%B2%E4%BF%A1%E6%81%AF%E7%9A%84%E9%9C%80%E6%B1%82%E8%BE%B9%E7%95%8C%E4%B8%8E%E6%9C%AC%E4%BD%93%E6%84%9F%E8%A7%89%E9%99%B7%E9%98%B1</link>
       <guid>https://xleave.github.io/posts/%E8%AE%B0%E5%BF%86%E4%B8%8E%E7%8A%B6%E6%80%81vla%E4%B8%AD%E5%8E%86%E5%8F%B2%E4%BF%A1%E6%81%AF%E7%9A%84%E9%9C%80%E6%B1%82%E8%BE%B9%E7%95%8C%E4%B8%8E%E6%9C%AC%E4%BD%93%E6%84%9F%E8%A7%89%E9%99%B7%E9%98%B1</guid>
-      <pubDate>Sat, 01 Aug 2026 16:20:00 GMT</pubDate>
-      <description>分析 VLA 中的记忆与状态问题：BridgeVLA++ 的时空记忆、FM-VLA 的力历史、State-free Policy 的本体感觉陷阱，以及 CamVLA 的视角解耦，系统回答&quot;当前观测何时不够用&quot;。</description>
+      <pubDate>Sat, 01 Aug 2026 08:20:00 GMT</pubDate>
+      <description>把当前状态重复八次和提供八帧真实历史，输入长度一样，RoboCasa365 的组合任务成功率却相差 8.2 个百分点。换个接入位置，差距又会怎样变？</description>
     </item>
     <item>
       <title>时间对齐全景：从动作分块到自适应执行承诺与运行时验证</title>
       <link>https://xleave.github.io/posts/%E6%97%B6%E9%97%B4%E5%AF%B9%E9%BD%90%E5%85%A8%E6%99%AF%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%88%86%E5%9D%97%E5%88%B0%E8%87%AA%E9%80%82%E5%BA%94%E6%89%A7%E8%A1%8C%E6%89%BF%E8%AF%BA%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E9%AA%8C%E8%AF%81</link>
       <guid>https://xleave.github.io/posts/%E6%97%B6%E9%97%B4%E5%AF%B9%E9%BD%90%E5%85%A8%E6%99%AF%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%88%86%E5%9D%97%E5%88%B0%E8%87%AA%E9%80%82%E5%BA%94%E6%89%A7%E8%A1%8C%E6%89%BF%E8%AF%BA%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E9%AA%8C%E8%AF%81</guid>
       <pubDate>Sun, 26 Jul 2026 11:00:00 GMT</pubDate>
-      <description>梳理 VLA 部署中的时间对齐全景：从 Action Chunking 的理论解释、推理延迟的异步补偿、自适应执行长度，到 CheckVLA 的运行时验证，12 篇论文构成完整的时间主线。</description>
+      <description>模型一次预测八步，机械臂可以只走前三步。用 RTC、A³、BCP 和 CheckVLA 比较动作怎样衔接、何时重算，以及执行中出了偏差还能换掉哪几步。</description>
     </item>
     <item>
       <title>手绘注释系统 Neat Annotations 集成与演示</title>
@@ -96,14 +117,14 @@
       <link>https://xleave.github.io/posts/%E5%8A%A8%E4%BD%9C%E8%A1%A8%E7%A4%BA%E7%9A%84%E7%BB%93%E6%9E%84%E4%B9%8B%E4%BA%89%E4%BB%8Etoken%E5%8C%96%E5%88%B0%E8%A1%8C%E4%B8%BA%E6%8A%BD%E8%B1%A1%E4%B8%8E%E8%BF%90%E5%8A%A8%E6%A8%A1%E5%BC%8F%E8%A7%A3%E8%80%A6</link>
       <guid>https://xleave.github.io/posts/%E5%8A%A8%E4%BD%9C%E8%A1%A8%E7%A4%BA%E7%9A%84%E7%BB%93%E6%9E%84%E4%B9%8B%E4%BA%89%E4%BB%8Etoken%E5%8C%96%E5%88%B0%E8%A1%8C%E4%B8%BA%E6%8A%BD%E8%B1%A1%E4%B8%8E%E8%BF%90%E5%8A%A8%E6%A8%A1%E5%BC%8F%E8%A7%A3%E8%80%A6</guid>
       <pubDate>Mon, 20 Jul 2026 14:15:00 GMT</pubDate>
-      <description>深入分析 VLA 中动作表示的最新研究：SALT 的语义对齐、BehaviorVLA 的行为先验、MoMo 的运动模式解耦、INTACT 的意图表示，以及 G0.5 统一自回归与 KinRT 运动学路由。</description>
+      <description>同一条轨迹可以重建得很准，却丢掉指令里的动词信息。看 SALT 怎样保留语义，MoMo 怎样迁移运动风格，以及动作专家在部署时能看到什么。</description>
     </item>
     <item>
       <title>VLM 到 VLA 的知识继承：冻结、微调与表示保留的实证研究</title>
       <link>https://xleave.github.io/posts/vlm%E5%88%B0vla%E7%9A%84%E7%9F%A5%E8%AF%86%E7%BB%A7%E6%89%BF%E5%86%BB%E7%BB%93%E5%BE%AE%E8%B0%83%E4%B8%8E%E8%A1%A8%E7%A4%BA%E4%BF%9D%E7%95%99%E7%9A%84%E5%AE%9E%E8%AF%81%E7%A0%94%E7%A9%B6</link>
       <guid>https://xleave.github.io/posts/vlm%E5%88%B0vla%E7%9A%84%E7%9F%A5%E8%AF%86%E7%BB%A7%E6%89%BF%E5%86%BB%E7%BB%93%E5%BE%AE%E8%B0%83%E4%B8%8E%E8%A1%A8%E7%A4%BA%E4%BF%9D%E7%95%99%E7%9A%84%E5%AE%9E%E8%AF%81%E7%A0%94%E7%A9%B6</guid>
       <pubDate>Wed, 15 Jul 2026 09:30:00 GMT</pubDate>
-      <description>系统梳理 VLM 向 VLA 迁移过程中的知识继承策略，从 LoRA 初始化、表示退化到 Prior-Expert 架构，分析如何在保留通识先验的同时实现动作适配。</description>
+      <description>GrinningFace 真机评测中，基线策略 30 次都把手臂移到了某张表情卡片上，只有 11 次选对。把识别和执行分开，才能看出冻结骨干、联合训练和表示对齐分别保住了什么。</description>
     </item>
     <item>
       <title>具身智能与交互式机器人学工具箱集成演示</title>
@@ -313,7 +334,7 @@
       <link>https://xleave.github.io/posts/%E9%AB%98%E9%80%9F%E6%84%9F%E7%9F%A5%E5%B9%BB%E8%A7%89_%E9%80%9F%E5%BA%A6%E4%B8%8E%E7%81%B0%E5%BA%A6%E5%AF%B9%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B0%BA%E5%AF%B8%E4%BC%B0%E8%AE%A1%E5%BD%B1%E5%93%8D%E7%9A%84%E5%9F%BA%E5%87%86%E7%A0%94%E7%A9%B6</link>
       <guid>https://xleave.github.io/posts/%E9%AB%98%E9%80%9F%E6%84%9F%E7%9F%A5%E5%B9%BB%E8%A7%89_%E9%80%9F%E5%BA%A6%E4%B8%8E%E7%81%B0%E5%BA%A6%E5%AF%B9%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B0%BA%E5%AF%B8%E4%BC%B0%E8%AE%A1%E5%BD%B1%E5%93%8D%E7%9A%84%E5%9F%BA%E5%87%86%E7%A0%94%E7%A9%B6</guid>
       <pubDate>Tue, 23 Jun 2026 03:00:00 GMT</pubDate>
-      <description>Pololu 3Pi+ 小车以四种速度驶过深浅不同的条带。360 次测量中，深浅条带的平均测宽误差相差最多 5.71 mm，出现在 115 mm/s。</description>
+      <description>Pololu 3pi+ 小车以四种速度驶过深浅不同的条带。360 次测量中，深浅条带的平均测宽误差相差最多 5.71 mm，出现在实测约 115 mm/s 的第三档。</description>
     </item>
     <item>
       <title>基于 PI05 VLA 机器人策略的 Franka 实时控制中 RT 内核的必要性解析</title>
@@ -323,18 +344,18 @@
       <description>探讨在结合 PI05 VLA 视觉语言动作模型与 Franka FCI 机械臂低级控制层时，为什么控制工作站必须部署 PREEMPT_RT 实时内核，分析时延抖动对控制回路稳定性、动作平滑度及实验结果一致性的深层技术影响。</description>
     </item>
     <item>
-      <title>前端全局快捷键命令行与模态窗口背景滚动锁定的交互设计方案</title>
+      <title>Astro 快捷键与搜索弹窗的滚动锁定</title>
       <link>https://xleave.github.io/posts/%E5%89%8D%E7%AB%AF%E5%85%A8%E5%B1%80%E5%BF%AB%E6%8D%B7%E9%94%AE%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%B8%8E%E6%A8%A1%E6%80%81%E7%AA%97%E5%8F%A3%E8%83%8C%E6%99%AF%E6%BB%9A%E5%8A%A8%E9%94%81%E5%AE%9A%E7%9A%84%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88</link>
       <guid>https://xleave.github.io/posts/%E5%89%8D%E7%AB%AF%E5%85%A8%E5%B1%80%E5%BF%AB%E6%8D%B7%E9%94%AE%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%B8%8E%E6%A8%A1%E6%80%81%E7%AA%97%E5%8F%A3%E8%83%8C%E6%99%AF%E6%BB%9A%E5%8A%A8%E9%94%81%E5%AE%9A%E7%9A%84%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88</guid>
       <pubDate>Mon, 22 Jun 2026 00:00:00 GMT</pubDate>
-      <description>本文记录个人博客中“全局命令行控制台 (Console)”与“搜索模态框”的交互开发细节。重点介绍全局键盘快捷键事件劫持的防重策略，以及在模态层展开时锁定背景页面滚动、防止滚动条消失引发页面抖动（Layout Shift）的工程方案。</description>
+      <description>在 1360 像素宽的窗口里，搜索弹窗锁住了滚动，标题却向右挪了 5 像素。记录滚动条占位、快捷键重复触发和关闭弹窗后焦点的检查方法。</description>
     </item>
     <item>
       <title>在Astro中基于SVG绘制物理足迹地图的坐标转换与对齐实践</title>
       <link>https://xleave.github.io/posts/%E5%9C%A8astro%E4%B8%AD%E5%9F%BA%E4%BA%8Esvg%E7%BB%98%E5%88%B6%E7%89%A9%E7%90%86%E8%B6%B3%E8%BF%B9%E5%9C%B0%E5%9B%BE%E7%9A%84%E5%9D%90%E6%A0%87%E8%BD%AC%E6%8D%A2%E4%B8%8E%E5%AF%B9%E9%BD%90%E5%AE%9E%E8%B7%B5</link>
       <guid>https://xleave.github.io/posts/%E5%9C%A8astro%E4%B8%AD%E5%9F%BA%E4%BA%8Esvg%E7%BB%98%E5%88%B6%E7%89%A9%E7%90%86%E8%B6%B3%E8%BF%B9%E5%9C%B0%E5%9B%BE%E7%9A%84%E5%9D%90%E6%A0%87%E8%BD%AC%E6%8D%A2%E4%B8%8E%E5%AF%B9%E9%BD%90%E5%AE%9E%E8%B7%B5</guid>
       <pubDate>Mon, 22 Jun 2026 00:00:00 GMT</pubDate>
-      <description>记录在Astro博客中基于SVG绘制离线物理足迹地图的实现过程，重点阐述如何通过比例变换与原点偏移，将任意地理经纬度坐标精准映射到SVG二维视口，并实现外部矢量世界地图背景的无缝对齐与主题适配。</description>
+      <description>在 800 × 450 的 SVG 视口里，用三个已知点检查底图的缩放和偏移，再看纬度改用墨卡托投影后，为什么不能沿用原来的比例。</description>
     </item>
     <item>
       <title>GitHub Actions 自动化部署静态博客的配置记录</title>
@@ -362,14 +383,14 @@
       <link>https://xleave.github.io/posts/%E6%8E%A5%E5%85%A5%E5%A1%9E%E5%A3%AC%E5%94%B1%E7%89%87%E4%BA%91%E7%AB%AF%E9%9F%B3%E9%A2%91%E7%9A%84%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95</link>
       <guid>https://xleave.github.io/posts/%E6%8E%A5%E5%85%A5%E5%A1%9E%E5%A3%AC%E5%94%B1%E7%89%87%E4%BA%91%E7%AB%AF%E9%9F%B3%E9%A2%91%E7%9A%84%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95</guid>
       <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
-      <description>记录在个人博客中接入 Monster Siren（塞壬唱片）官方 CDN 音频资源的完整方案，包括 API 分析、CORS 跨域处理与播放器实现思路。</description>
+      <description>旧播放器靠公共代理查找音频地址。代理返回 403 后，歌单里五首歌的备用地址都是空的。现在这些曲目直接链接到塞壬唱片官网。</description>
     </item>
     <item>
       <title>把 OneDrive 作为图床使用</title>
       <link>https://xleave.github.io/posts/%E6%8A%8Aonedrive%E4%BD%9C%E4%B8%BA%E5%9B%BE%E5%BA%8A%E4%BD%BF%E7%94%A8</link>
       <guid>https://xleave.github.io/posts/%E6%8A%8Aonedrive%E4%BD%9C%E4%B8%BA%E5%9B%BE%E5%BA%8A%E4%BD%BF%E7%94%A8</guid>
       <pubDate>Sun, 17 Dec 2023 00:19:10 GMT</pubDate>
-      <description>介绍如何利用 OneDrive 的嵌入和共享功能，为 Markdown 文档提供图片托管服务。</description>
+      <description>2023 年在 Markdown 里引用 OneDrive 图片的记录。用未登录窗口检查链接，分清图片地址和分享页面。</description>
     </item>
     <item>
       <title>Markdown语法简述</title>

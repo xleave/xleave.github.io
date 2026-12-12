@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" width="840" height="410" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">分对次数 / 30</title>
+  <desc id="desc">无压力输入 11。直接拼接 3 帧 19。长窗口去掉频域 16。完整模型 25</desc>
+  <rect x="0" y="0" width="840" height="410" rx="4" fill="#eeeaf8" opacity="1"/>
+  <text x="40" y="61" font-size="32" text-anchor="start" font-weight="700" fill="#523995">分对次数 / 30</text>
+  <rect x="40" y="88" width="760" height="2" rx="1" fill="#9181bb" opacity="0.36"/>
+  <text x="800" y="60" font-size="26" text-anchor="end" font-weight="500" fill="#523995">TickTac</text>
+  <text x="40" y="157" font-size="27" text-anchor="start" font-weight="500" fill="#523995">无压力输入</text>
+  <rect x="271" y="136" width="448" height="22" rx="4" fill="#9181bb" opacity="0.18"/>
+  <rect x="271" y="136" width="164.3" height="22" rx="4" fill="#9181bb" opacity="1"/>
+  <text x="797" y="157" font-size="28" text-anchor="end" font-weight="700" fill="#523995">11</text>
+  <text x="40" y="227" font-size="27" text-anchor="start" font-weight="500" fill="#523995">直接拼接 3 帧</text>
+  <rect x="271" y="206" width="448" height="22" rx="4" fill="#9181bb" opacity="0.18"/>
+  <rect x="271" y="206" width="283.7" height="22" rx="4" fill="#9181bb" opacity="1"/>
+  <text x="797" y="227" font-size="28" text-anchor="end" font-weight="700" fill="#523995">19</text>
+  <text x="40" y="297" font-size="27" text-anchor="start" font-weight="500" fill="#523995">长窗口去掉频域</text>
+  <rect x="271" y="276" width="448" height="22" rx="4" fill="#9181bb" opacity="0.18"/>
+  <rect x="271" y="276" width="238.9" height="22" rx="4" fill="#9181bb" opacity="1"/>
+  <text x="797" y="297" font-size="28" text-anchor="end" font-weight="700" fill="#523995">16</text>
+  <text x="40" y="367" font-size="27" text-anchor="start" font-weight="500" fill="#523995">完整模型</text>
+  <rect x="271" y="346" width="448" height="22" rx="4" fill="#9181bb" opacity="0.18"/>
+  <rect x="271" y="346" width="373.3" height="22" rx="4" fill="#523995" opacity="1"/>
+  <text x="797" y="367" font-size="28" text-anchor="end" font-weight="700" fill="#523995">25</text>
+</svg>
