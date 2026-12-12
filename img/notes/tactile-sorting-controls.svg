@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" role="img" aria-labelledby="title desc">
+<title id="title">盖色、起点和配重的四种组合</title><desc id="desc">蓝盖和黄盖罐各有 200 克和 400 克两种，但左右起点与配重仍完全对应。灰色配重藏在罐内。</desc>
+<rect width="760" height="392" rx="20" fill="#f1f5f8"/>
+<g text-anchor="middle" fill="#293f56" font-family="system-ui,sans-serif" font-size="24">
+<g font-size="21" font-weight="600"><text x="56" y="36">轮次</text><text x="182" y="36">盖色</text><text x="343" y="36">起点</text><text x="481" y="36">总质量</text><text x="642" y="36">正确去向</text></g>
+<g transform="translate(0 83)">
+<path stroke="#cfd8e1" d="M32 -30H728"/>
+<text x="56" y="10">1</text><g transform="translate(130 -18)"><rect x="0" y="2" width="44" height="39" rx="7" fill="#fff" stroke="#768a9f" stroke-width="2"/><path d="M2 5H42" stroke="#4878b8" stroke-width="11" stroke-linecap="round"/><rect x="6" y="25" width="32" height="11" rx="2" fill="#778796"/></g>
+<text x="218" y="10">蓝盖</text><text x="343" y="10">左</text><text x="481" y="10">200 g</text><text x="642" y="10" fill="#1a6a5e" font-weight="600">小托盘</text></g>
+<g transform="translate(0 160)">
+<path stroke="#cfd8e1" d="M32 -30H728"/>
+<text x="56" y="10">2</text><g transform="translate(130 -18)"><rect x="0" y="2" width="44" height="39" rx="7" fill="#fff" stroke="#768a9f" stroke-width="2"/><path d="M2 5H42" stroke="#db9d23" stroke-width="11" stroke-linecap="round"/><rect x="6" y="14" width="32" height="22" rx="2" fill="#778796"/></g>
+<text x="218" y="10">黄盖</text><text x="343" y="10">右</text><text x="481" y="10">400 g</text><text x="642" y="10" fill="#754476" font-weight="600">大托盘</text></g>
+<g transform="translate(0 237)">
+<path stroke="#cfd8e1" d="M32 -30H728"/>
+<text x="56" y="10">3</text><g transform="translate(130 -18)"><rect x="0" y="2" width="44" height="39" rx="7" fill="#fff" stroke="#768a9f" stroke-width="2"/><path d="M2 5H42" stroke="#4878b8" stroke-width="11" stroke-linecap="round"/><rect x="6" y="14" width="32" height="22" rx="2" fill="#778796"/></g>
+<text x="218" y="10">蓝盖</text><text x="343" y="10">右</text><text x="481" y="10">400 g</text><text x="642" y="10" fill="#754476" font-weight="600">大托盘</text></g>
+<g transform="translate(0 314)">
+<path stroke="#cfd8e1" d="M32 -30H728"/>
+<text x="56" y="10">4</text><g transform="translate(130 -18)"><rect x="0" y="2" width="44" height="39" rx="7" fill="#fff" stroke="#768a9f" stroke-width="2"/><path d="M2 5H42" stroke="#db9d23" stroke-width="11" stroke-linecap="round"/><rect x="6" y="25" width="32" height="11" rx="2" fill="#778796"/></g>
+<text x="218" y="10">黄盖</text><text x="343" y="10">左</text><text x="481" y="10">200 g</text><text x="642" y="10" fill="#1a6a5e" font-weight="600">小托盘</text></g>
+<text x="380" y="376" fill="#546678" font-size="19">灰色配重藏在罐内，只有读者能看到。</text>
+</g></svg>

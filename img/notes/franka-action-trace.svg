@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 444" width="840" height="444" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">动作 A17 的两次回放</title>
+  <desc id="desc">合成数据，时间单位为毫秒。时刻 0 签发许可，80 时动作抵达，100 时许可失效。等待 30 毫秒后检查已过期，等待 10 毫秒后检查仍有效。</desc>
+  <rect width="840" height="444" rx="8" fill="#f4f5ee"/>
+  <g fill="#253f45">
+    <text x="34" y="55" font-size="32" font-weight="700">动作 A17 的两次回放</text>
+    <text x="804" y="54" font-size="24" text-anchor="end">合成数据 · 时间单位为毫秒</text>
+  </g>
+  <path d="M34 82H806" stroke="#bdc9c1" stroke-width="2"/>
+  <!-- 0 ms starts at x=128. Each millisecond spans 5.5 units. -->
+  <rect x="678" y="145" width="110" height="220" fill="#f5e3d9"/>
+  <g stroke="#dbe2da" stroke-width="1.5">
+    <path d="M128 145V365M238 145V365M348 145V365M458 145V365M788 145V365"/>
+    <path d="M128 365H788"/>
+  </g>
+  <g font-size="25" font-weight="600">
+    <text x="128" y="128" fill="#314e56">签发许可</text>
+    <text x="568" y="128" text-anchor="end" fill="#314e56">收到动作</text>
+    <text x="678" y="128" text-anchor="middle" fill="#964223">许可失效</text>
+  </g>
+  <g stroke="#617e87" stroke-width="19">
+    <path d="M128 190H568M128 295H568"/>
+  </g>
+  <g fill="#334f57" font-size="24" font-weight="600">
+    <text x="112" y="198" text-anchor="end">排队 30</text>
+    <text x="112" y="303" text-anchor="end">排队 10</text>
+  </g>
+  <path d="M568 190H733" stroke="#ac4a28" stroke-width="19"/>
+  <path d="M568 295H623" stroke="#117161" stroke-width="19"/>
+  <path d="M568 145V365" stroke="#314e56" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M678 145V365" stroke="#964223" stroke-width="3" stroke-dasharray="7 6"/>
+  <g fill="#fff" stroke="#314e56" stroke-width="4">
+    <circle cx="568" cy="190" r="9"/>
+    <circle cx="568" cy="295" r="9"/>
+  </g>
+  <circle cx="733" cy="190" r="16" fill="#9b3c1b"/>
+  <circle cx="623" cy="295" r="16" fill="#096353"/>
+  <g stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M727 184L739 196M739 184L727 196"/>
+    <path d="M615 295L621 301L632 289"/>
+  </g>
+  <g font-size="26" font-weight="700">
+    <text x="128" y="239" fill="#963e1d">110 毫秒检查，已过期</text>
+    <text x="128" y="344" fill="#096353">90 毫秒检查，仍有效</text>
+  </g>
+  <g text-anchor="middle" fill="#314e56" font-size="25" font-weight="500">
+    <text x="128" y="409">0</text>
+    <text x="238" y="409">20</text>
+    <text x="348" y="409">40</text>
+    <text x="458" y="409">60</text>
+    <text x="568" y="409" font-weight="700">80</text>
+    <text x="678" y="409" font-weight="700" fill="#964223">100</text>
+    <text x="788" y="409">120</text>
+  </g>
+</svg>

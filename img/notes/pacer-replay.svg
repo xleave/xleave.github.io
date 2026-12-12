@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="456" viewBox="0 0 840 456" role="img" aria-labelledby="title desc" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <title id="title">从开始模糊到首次报警，相隔 100 毫秒</title>
+  <desc id="desc">合成数据。从 0 开始，每隔 50 毫秒取一帧。原片的清晰度为 80、34、76、82、74、78、84、72、76。第 200 到 350 毫秒的四帧加模糊后分别为 48、32、25、22。连续两帧低于 40 才报警，首次报警在第 300 毫秒。两次回放在第 50 毫秒都只有一帧低于 40。</desc>
+  <rect width="840" height="456" rx="8" fill="#f5f6f0"/>
+  <g fill="#233f45">
+    <text x="32" y="48" font-size="32" font-weight="700">从模糊到首报，隔了 100 毫秒</text>
+    <text x="806" y="48" font-size="23" text-anchor="end">合成数据 · 时间单位为毫秒</text>
+  </g>
+  <path d="M32 69H808" stroke="#c1cfcb" stroke-width="2"/>
+  <g font-size="23" font-weight="600">
+    <text x="32" y="106" fill="#304c51">清晰度</text>
+    <path d="M218 98H276" stroke="#116d69" stroke-width="4"/>
+    <rect x="240" y="91" width="14" height="14" fill="#116d69"/>
+    <text x="288" y="106" fill="#116d69">原片</text>
+    <path d="M412 98H470" stroke="#a44120" stroke-width="4"/>
+    <circle cx="441" cy="98" r="7" fill="#a44120"/>
+    <text x="482" y="106" fill="#a44120">加模糊</text>
+    <path d="M632 98H692" stroke="#5b6d70" stroke-width="3" stroke-dasharray="9 6"/>
+    <text x="704" y="106" fill="#465e62">阈值 40</text>
+  </g>
+  <!-- x = 96 + 1.68 × time in milliseconds. y = 368 − 2.5 × score. -->
+  <rect x="432" y="122" width="168" height="244" fill="#f6e5d8"/>
+  <path d="M96 122V366M180 122V366M264 122V366M348 122V366M516 122V366M684 122V366M768 122V366" stroke="#dce4df" stroke-width="1.6"/>
+  <path d="M432 122V366M600 122V366" stroke="#c98767" stroke-width="2"/>
+  <path d="M72 268H796" stroke="#5b6d70" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <text x="60" y="276" text-anchor="end" font-size="23" fill="#465e62">40</text>
+  <path d="M96 168L180 283L264 178L348 163L432 183L516 173L600 158L684 188L768 178" fill="none" stroke="#116d69" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M348 163L432 248L516 288L600 305L684 313L768 178" fill="none" stroke="#a44120" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#116d69">
+    <rect x="89" y="161" width="14" height="14"/>
+    <rect x="173" y="276" width="14" height="14"/>
+    <rect x="257" y="171" width="14" height="14"/>
+    <rect x="341" y="156" width="14" height="14"/>
+    <rect x="425" y="176" width="14" height="14"/>
+    <rect x="509" y="166" width="14" height="14"/>
+    <rect x="593" y="151" width="14" height="14"/>
+    <rect x="677" y="181" width="14" height="14"/>
+    <rect x="761" y="171" width="14" height="14"/>
+  </g>
+  <g fill="#a44120">
+    <circle cx="432" cy="248" r="8"/>
+    <circle cx="516" cy="288" r="8"/>
+    <circle cx="600" cy="305" r="8"/>
+    <circle cx="684" cy="313" r="8"/>
+    <circle cx="600" cy="305" r="15" stroke="#a44120" stroke-width="3" fill="none"/>
+  </g>
+  <g text-anchor="middle" font-size="24" font-weight="700" fill="#095b57" stroke="#f5f6f0" stroke-width="5" paint-order="stroke">
+    <text x="96" y="151">80</text>
+    <text x="180" y="317">34</text>
+    <text x="264" y="161">76</text>
+    <text x="348" y="146">82</text>
+    <text x="432" y="166">74</text>
+    <text x="516" y="156" stroke="#f6e5d8">78</text>
+    <text x="600" y="141">84</text>
+    <text x="684" y="171">72</text>
+    <text x="768" y="161">76</text>
+    <g fill="#943714">
+      <text x="432" y="231">48</text>
+      <text x="516" y="323" stroke="#f6e5d8">32</text>
+      <text x="600" y="347">25</text>
+      <text x="684" y="347">22</text>
+    </g>
+  </g>
+  <path d="M72 366H796" stroke="#b5c6c1" stroke-width="2"/>
+  <g text-anchor="middle" fill="#334e54" font-size="24" font-weight="500">
+    <text x="96" y="398">0</text>
+    <text x="180" y="398">50</text>
+    <text x="264" y="398">100</text>
+    <text x="348" y="398">150</text>
+    <text x="432" y="398" fill="#943714" font-weight="700">200</text>
+    <text x="516" y="398">250</text>
+    <text x="600" y="398" fill="#943714" font-weight="700">300</text>
+    <text x="684" y="398">350</text>
+    <text x="768" y="398">400</text>
+    <text x="180" y="435" font-size="23">仅一帧低于 40</text>
+    <text x="432" y="435" fill="#943714" font-weight="700">开始模糊</text>
+    <text x="600" y="435" fill="#943714" font-weight="700">首次报警</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 406" role="img" aria-labelledby="t d">
+<title id="t">同一件 300 克的物体，夹得更紧时的质量读数</title>
+<desc id="d">两侧测量轴内倾三度。5 牛顿与 10 牛顿时总切向力折算的质量分别为 352.9 克和 406.3 克。用双通道还原竖直分力后都是 300 克。示意仿真。</desc>
+<rect width="760" height="406" rx="18" fill="#f0f5f5"/>
+<g font-family="system-ui,sans-serif" font-size="22" fill="#34494f">
+<text x="32" y="42" font-weight="650">质量读数（克）</text><text x="723" y="42" text-anchor="end" font-size="20">静态仿真 · 内倾 3°</text>
+<path stroke="#bdcece" d="M98 91H718 M98 201H718 M98 311H718"/>
+<g text-anchor="end"><text x="80" y="99">400</text><text x="80" y="209">350</text><text x="80" y="319">300</text></g>
+<path stroke="#c4cdcc" stroke-dasharray="5 5" d="M164 195V329M514 77V329"/>
+<g stroke-width="4" fill="none"><path stroke="#23548c" d="M164 194.54L514 77.17"/><path stroke="#137360" d="M164 311H514"/></g>
+<g fill="#23548c"><circle cx="164" cy="194.54" r="7"/><circle cx="514" cy="77.17" r="7"/>
+<text x="164" y="169" text-anchor="middle" font-weight="650">352.9</text>
+<text x="545" y="88" font-weight="650">406.3</text><text x="545" y="122">未补偿</text></g>
+<g fill="#137360"><path d="M157 304h14v14h-14z M507 304h14v14h-14z"/>
+<text x="164" y="283" text-anchor="middle" font-weight="650">300.0</text>
+<text x="514" y="283" text-anchor="middle" font-weight="650">300.0</text>
+<text x="545" y="319">角度补偿后</text></g>
+<g text-anchor="middle"><text x="164" y="369">单指 5 N</text><text x="514" y="369">单指 10 N</text></g>
+</g></svg>

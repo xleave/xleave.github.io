@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="490" viewBox="0 0 912 490" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">单峰与双峰压力场在 8 × 8 阵列上的各列最大压强</title>
+  <desc id="desc">合成压力图，总力约 2.262 N。从左数第三列和第六列的最大压强，单峰为 19.50 kPa，双峰为 28.64 kPa。两张图中间两列的最大压强均为 29.99 kPa。</desc>
+  <!-- 24 mm square, 96 × 96 cell centres, means of 12 × 12 blocks. Single centred Gaussian sigma_x=4.487831692964632 mm, sigma_y=1.5 mm, normalized to 2.261946708446 N. Double Gaussian centres (±3,0) mm, sigma=1.5 mm, amplitude 80 kPa each. -->
+  <rect width="912" height="490" fill="#f9f4e9"/>
+  <g font-size="28" font-weight="700">
+    <text x="30" y="61" fill="#253e41" font-size="32">各列最大压强（kPa）</text>
+    <rect x="590" y="40" width="24" height="24" fill="#b04c24"/>
+    <text x="626" y="62" fill="#b04c24">单峰</text>
+    <rect x="742" y="40" width="24" height="24" fill="#11665f"/>
+    <text x="778" y="62" fill="#11665f">双峰</text>
+  </g>
+  <path d="M74 158H838 M74 238H838 M74 318H838" stroke="#c6c9bc" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M74 398H838" stroke="#87948d" stroke-width="2"/>
+  <g fill="#435a5a" text-anchor="end" font-size="23">
+    <text x="60" y="166">30</text>
+    <text x="60" y="246">20</text>
+    <text x="60" y="326">10</text>
+    <text x="60" y="406">0</text>
+  </g>
+  <g id="single" fill="#b04c24">
+    <rect x="85" y="379.9158" width="33" height="18.0842" data-kpa="2.260529"/>
+    <rect x="181" y="332.0982" width="33" height="65.9018" data-kpa="8.237726"/>
+    <rect x="277" y="242.0164" width="33" height="155.9836" data-kpa="19.497948"/>
+    <rect x="373" y="158.0602" width="33" height="239.9398" data-kpa="29.992477"/>
+    <rect x="469" y="158.0602" width="33" height="239.9398" data-kpa="29.992477"/>
+    <rect x="565" y="242.0164" width="33" height="155.9836" data-kpa="19.497948"/>
+    <rect x="661" y="332.0982" width="33" height="65.9018" data-kpa="8.237726"/>
+    <rect x="757" y="379.9158" width="33" height="18.0842" data-kpa="2.260529"/>
+  </g>
+  <g id="double" fill="#11665f">
+    <rect x="122" y="397.9851" width="33" height="0.0149" data-kpa="0.001863"/>
+    <rect x="218" y="387.1568" width="33" height="10.8432" data-kpa="1.355396"/>
+    <rect x="314" y="168.8884" width="33" height="229.1116" data-kpa="28.638944"/>
+    <rect x="410" y="158.0602" width="33" height="239.9398" data-kpa="29.992477"/>
+    <rect x="506" y="158.0602" width="33" height="239.9398" data-kpa="29.992477"/>
+    <rect x="602" y="168.8884" width="33" height="229.1116" data-kpa="28.638944"/>
+    <rect x="698" y="387.1568" width="33" height="10.8432" data-kpa="1.355396"/>
+    <rect x="794" y="397.9851" width="33" height="0.0149" data-kpa="0.001863"/>
+  </g>
+  <g font-size="26" font-weight="700" text-anchor="middle">
+    <text x="456" y="122" fill="#253e41">29.99</text>
+    <path d="M373 147V136H539V147" fill="none" stroke="#536865" stroke-width="2"/>
+    <text x="330" y="150" fill="#11665f">28.64</text>
+    <text x="276" y="230" fill="#b04c24">19.50</text>
+  </g>
+  <g font-size="25" text-anchor="middle" fill="#435a5a">
+    <text x="120" y="442">1</text>
+    <text x="216" y="442">2</text>
+    <text x="312" y="442">3</text>
+    <text x="408" y="442">4</text>
+    <text x="504" y="442">5</text>
+    <text x="600" y="442">6</text>
+    <text x="696" y="442">7</text>
+    <text x="792" y="442">8</text>
+    <text x="867" y="442">列</text>
+  </g>
+</svg>
