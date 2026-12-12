@@ -5,8 +5,15 @@
     <description>Y4n-CI 的个人博客，记录程序与生活，发现更有趣的世界。</description>
     <link>https://xleave.github.io</link>
     <atom:link href="https://xleave.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 16:30:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:43:37 GMT</lastBuildDate>
     
+    <item>
+      <title>Contact-WAM 插 USB，15 次碰边后有 12 次插到了底</title>
+      <link>https://xleave.github.io/posts/contact-wam-rim-recovery</link>
+      <guid>https://xleave.github.io/posts/contact-wam-rim-recovery</guid>
+      <pubDate>Sat, 12 Dec 2026 16:10:00 GMT</pubDate>
+      <description>在 30 次 USB 插入里，Contact-WAM 有一半碰到了接口边缘，最后却成功了 27 次。拆开原文表 3，可以分别看到机械臂有几次直接对准，又有几次碰边后找回了位置。</description>
+    </item>
     <item>
       <title>把触觉停在规划开始那一刻，RT²C 还能发好三张牌吗？</title>
       <link>https://xleave.github.io/posts/rt2c-feedback-age</link>
@@ -19,7 +26,7 @@
       <link>https://xleave.github.io/posts/ticktac-pressure-history</link>
       <guid>https://xleave.github.io/posts/ticktac-pressure-history</guid>
       <pubDate>Sat, 12 Dec 2026 16:06:00 GMT</pubDate>
-      <description>分拣、搬运和控制压力，在 TickTac 里有三种不同的计分方式。把螺丝袋掉落的八次找出来，才知道 83.3% 能回答什么问题。</description>
+      <description>完整模型在 30 次分拣里有 25 次选对了区域。去掉压力输入的那组，螺丝袋掉了 8 次，空夹爪最后去了哪里，仍然算进分类成绩。</description>
     </item>
     <item>
       <title>换一颗同型号的指尖，Rosetta Touch 还能读准力吗？</title>
@@ -57,11 +64,11 @@
       <description>在新 Windows 机器上搭建博客环境，依次排查 TLS 证书吊销检查、命令行代理、原生模块加载、Rollup 的 WASM 替代方案和构建时缺失的文章徽章。</description>
     </item>
     <item>
-      <title>触觉介入 VLA 的时机之争：触觉融合路线的一个思考</title>
+      <title>触觉介入 VLA 的时机，从示教者的手到执行中的夹爪</title>
       <link>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E4%BB%8B%E5%85%A5vla%E7%9A%84%E6%97%B6%E6%9C%BA%E4%B9%8B%E4%BA%89%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E8%B7%AF%E7%BA%BF%E7%9A%84%E4%B8%80%E4%B8%AA%E6%80%9D%E8%80%83</link>
       <guid>https://xleave.github.io/posts/%E8%A7%A6%E8%A7%89%E4%BB%8B%E5%85%A5vla%E7%9A%84%E6%97%B6%E6%9C%BA%E4%B9%8B%E4%BA%89%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E8%B7%AF%E7%BA%BF%E7%9A%84%E4%B8%80%E4%B8%AA%E6%80%9D%E8%80%83</guid>
       <pubDate>Mon, 05 Oct 2026 00:30:00 GMT</pubDate>
-      <description>HapticVLA 在训练时用触觉，Uni-VLaT 预测未来接触，Visible Touch 把接触画进图像，HapTile 把反馈传给示教者。沿着一次抓取看这四种选择各自解决什么问题。</description>
+      <description>HapticVLA 拿掉推理时的触觉，Uni-VLaT 用新的触觉读数决定何时迈步。把各自的对照组摊开，能看出两种任务究竟让传感器做了什么。</description>
     </item>
     <item>
       <title>VLA 系统安全：从约束学习到运行时屏蔽的分层防护体系</title>
@@ -162,11 +169,11 @@
       <description>系统解析基于采样的运动规划算法 RRT、RRT* 和 PRM 的核心原理，对比其在完备性、最优性、计算效率以及适用场景上的差异。</description>
     </item>
     <item>
-      <title>阻抗控制与力-位混合控制在精密操作中的原理与选型</title>
+      <title>阻抗控制与力位混合控制，拿擦桌子算一遍</title>
       <link>https://xleave.github.io/posts/%E9%98%BB%E6%8A%97%E6%8E%A7%E5%88%B6%E4%B8%8E%E5%8A%9B%E4%BD%8D%E6%B7%B7%E5%90%88%E6%8E%A7%E5%88%B6%E5%9C%A8%E7%B2%BE%E5%AF%86%E6%93%8D%E4%BD%9C%E4%B8%AD%E7%9A%84%E5%8E%9F%E7%90%86%E4%B8%8E%E9%80%89%E5%9E%8B</link>
       <guid>https://xleave.github.io/posts/%E9%98%BB%E6%8A%97%E6%8E%A7%E5%88%B6%E4%B8%8E%E5%8A%9B%E4%BD%8D%E6%B7%B7%E5%90%88%E6%8E%A7%E5%88%B6%E5%9C%A8%E7%B2%BE%E5%AF%86%E6%93%8D%E4%BD%9C%E4%B8%AD%E7%9A%84%E5%8E%9F%E7%90%86%E4%B8%8E%E9%80%89%E5%9E%8B</guid>
       <pubDate>Fri, 03 Jul 2026 03:40:00 GMT</pubDate>
-      <description>解析阻抗控制和力-位混合控制的数学原理与物理直觉，对比两种柔顺控制策略的特性、适用场景以及在精密操作任务中的工程选型考量。</description>
+      <description>同一条擦拭轨迹，桌面高出 2 毫米后，法向力会变多少？用静态受力推导和一个选择矩阵，区分柔顺跟踪和恒力擦拭。</description>
     </item>
     <item>
       <title>多任务强化学习中的参数共享与任务干扰问题</title>
@@ -267,11 +274,11 @@
       <description>探讨机器人操作任务中奖励函数的设计方法论，从稀疏奖励的探索困难出发，分析基于距离的密集奖励、基于阶段的奖励分解、势函数奖励塑形以及学习式奖励等方案的原理与权衡。</description>
     </item>
     <item>
-      <title>具身智能中的观测空间设计：RGB、深度、点云与触觉的工程权衡</title>
+      <title>机器人抓取的观测空间，沿着一次插接看 RGB、深度、点云和触觉</title>
       <link>https://xleave.github.io/posts/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%B8%AD%E7%9A%84%E8%A7%82%E6%B5%8B%E7%A9%BA%E9%97%B4%E8%AE%BE%E8%AE%A1rgb%E6%B7%B1%E5%BA%A6%E7%82%B9%E4%BA%91%E4%B8%8E%E8%A7%A6%E8%A7%89%E7%9A%84%E5%B7%A5%E7%A8%8B%E6%9D%83%E8%A1%A1</link>
       <guid>https://xleave.github.io/posts/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%B8%AD%E7%9A%84%E8%A7%82%E6%B5%8B%E7%A9%BA%E9%97%B4%E8%AE%BE%E8%AE%A1rgb%E6%B7%B1%E5%BA%A6%E7%82%B9%E4%BA%91%E4%B8%8E%E8%A7%A6%E8%A7%89%E7%9A%84%E5%B7%A5%E7%A8%8B%E6%9D%83%E8%A1%A1</guid>
       <pubDate>Fri, 03 Jul 2026 03:10:00 GMT</pubDate>
-      <description>分析具身智能系统中不同传感模态（RGB 图像、深度图、点云、触觉）的信息特征与工程权衡，探讨观测空间设计对策略学习效率和泛化能力的影响。</description>
+      <description>插头落在孔边、外壳遮住插口、手指夹偏，这些失败在记录里各留下什么痕迹？从像素反投影到指尖标定，逐段检查策略能看到的证据。</description>
     </item>
     <item>
       <title>VLA 模型中的 Flow Matching 与 Diffusion Policy 对比</title>
@@ -288,18 +295,18 @@
       <description>探讨 VLA 模型中将视觉图像、语言文本和机器人动作统一编码为 Token 序列的技术策略，分析 ViT patch 编码、BPE 文本 Token 化、动作离散化与连续嵌入等方法的设计权衡。</description>
     </item>
     <item>
-      <title>VLA 推理延迟与机械臂控制频率的矛盾：异步推理架构设计</title>
+      <title>VLA 异步推理时，动作缓冲区该从哪一步读起</title>
       <link>https://xleave.github.io/posts/vla%E6%8E%A8%E7%90%86%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%9C%BA%E6%A2%B0%E8%87%82%E6%8E%A7%E5%88%B6%E9%A2%91%E7%8E%87%E7%9A%84%E7%9F%9B%E7%9B%BE%E5%BC%82%E6%AD%A5%E6%8E%A8%E7%90%86%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1</link>
       <guid>https://xleave.github.io/posts/vla%E6%8E%A8%E7%90%86%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%9C%BA%E6%A2%B0%E8%87%82%E6%8E%A7%E5%88%B6%E9%A2%91%E7%8E%87%E7%9A%84%E7%9F%9B%E7%9B%BE%E5%BC%82%E6%AD%A5%E6%8E%A8%E7%90%86%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1</guid>
       <pubDate>Fri, 03 Jul 2026 03:04:00 GMT</pubDate>
-      <description>分析 VLA 模型推理延迟与机械臂底层控制频率之间的根本矛盾，讨论异步推理架构、预测性推理调度以及延迟隐藏策略的设计方案，探讨如何在保证控制连续性的同时容纳大模型的推理开销。</description>
+      <description>一帧图像到新计划可用花了 120 毫秒。按 20 Hz 发动作、1 kHz 跑伺服，分别用哪一个时钟决定换段，直接影响机械臂下一步的目标。</description>
     </item>
     <item>
-      <title>Action Chunking 机制解析：为什么 VLA 模型输出动作序列而非单步指令</title>
+      <title>Action Chunking 的预测长度和执行步数，拿 π₀ 和 ACT 对照</title>
       <link>https://xleave.github.io/posts/actionchunking%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90%E4%B8%BA%E4%BB%80%E4%B9%88vla%E6%A8%A1%E5%9E%8B%E8%BE%93%E5%87%BA%E5%8A%A8%E4%BD%9C%E5%BA%8F%E5%88%97%E8%80%8C%E9%9D%9E%E5%8D%95%E6%AD%A5%E6%8C%87%E4%BB%A4</link>
       <guid>https://xleave.github.io/posts/actionchunking%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90%E4%B8%BA%E4%BB%80%E4%B9%88vla%E6%A8%A1%E5%9E%8B%E8%BE%93%E5%87%BA%E5%8A%A8%E4%BD%9C%E5%BA%8F%E5%88%97%E8%80%8C%E9%9D%9E%E5%8D%95%E6%AD%A5%E6%8C%87%E4%BB%A4</guid>
       <pubDate>Fri, 03 Jul 2026 03:02:00 GMT</pubDate>
-      <description>深入解析 Action Chunking 机制的设计动机与技术原理，分析 VLA 模型为何选择输出多步动作序列而非逐步生成单步指令，以及这一设计对推理延迟、动作平滑性和任务成功率的影响。</description>
+      <description>π₀ 一次生成 50 步，在两组机器人上分别走 16 步和 25 步。ACT 每步都重新预测，重叠的动作还要按生成时间加权。</description>
     </item>
     <item>
       <title>VLA 模型架构演进：从 RT-2 到 π0 的设计范式变迁</title>
